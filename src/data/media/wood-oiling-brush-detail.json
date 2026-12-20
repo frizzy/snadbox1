@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a17330-wood-oiling-brush-detail.jpg",
+    "src": "../../assets/library/wood-oiling-brush-detail.jpg",
     "width": 1500,
     "height": 1125
   },
-  "alt": "wood oiling brush detail"
+  "alt": "wood oiling brush detail",
+  "locale": "en",
+  "translationKey": "ac5f384f-1eb7-4883-b1d3-90ba1f1aee80"
 }

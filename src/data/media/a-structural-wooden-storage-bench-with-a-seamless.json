@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/603602-storage-bench-with-cushions.jpg",
+    "src": "../../assets/library/a-structural-wooden-storage-bench-with-a-seamless.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "A structural wooden storage bench with a seamless integrated sliding storage for a clutter-free hallway.",
-  "link": "https://unsplash.com/@leafyinteriors?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@leafyinteriors?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "2e612bf8-79a4-45e1-b5b2-6c5fb7f05413"
 }

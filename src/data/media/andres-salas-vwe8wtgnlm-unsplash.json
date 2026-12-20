@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/17c9fd-andres-salas-vwe8wtgnlm-unsplash.jpg",
+    "src": "../../assets/library/andres-salas-vwe8wtgnlm-unsplash.jpg",
     "width": 1248,
     "height": 826
   },
   "alt": "andres salas vwe8wtgnlm unsplash",
-  "link": "https://unsplash.com/@casrphotography?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@casrphotography?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "9430a563-6ff8-4571-b664-1180cb8ddcb0"
 }

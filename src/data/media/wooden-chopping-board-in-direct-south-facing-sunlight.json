@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/43059f-sun-lit-chopping-board.jpg",
+    "src": "../../assets/library/wooden-chopping-board-in-direct-south-facing-sunlight.jpg",
     "width": 833,
     "height": 1250
   },
   "alt": "Wooden chopping board in direct South-facing sunlight, showing the sun as a natural sanitiser for the kitchen.",
-  "link": "https://unsplash.com/@rumanamin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@rumanamin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "cad10bb4-9fb9-4fd4-b492-86f08d6ee47b"
 }

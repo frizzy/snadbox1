@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/f01ea2-organic-biophilic-interior.jpg",
+    "src": "../../assets/library/bright-interior-space-with-natural-light-greenery-and.jpg",
     "width": 1800,
     "height": 1200
   },
   "alt": "Bright interior space with natural light, greenery, and soft neutral materials creating a calm biophilic atmosphere.",
-  "link": "https://unsplash.com/@andreportolesi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@andreportolesi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "a5dcb56d-9e18-4a54-8b93-3d4db47b3a80"
 }

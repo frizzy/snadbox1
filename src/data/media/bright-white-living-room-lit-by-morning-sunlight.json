@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/398401-ezcurtain-life-elmsyhpagei-unsplash.jpg",
+    "src": "../../assets/library/bright-white-living-room-lit-by-morning-sunlight.jpg",
     "width": 1474,
     "height": 982
   },
   "alt": "Bright white living room lit by morning sunlight for peace and calm.",
-  "link": "https://unsplash.com/@ezcurtainlife?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@ezcurtainlife?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "1729d1c4-005b-493e-9e50-70d036a46d78"
 }

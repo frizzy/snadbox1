@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/90a7ec-secure-seating-zone-dark-wood-armchairs.jpg",
+    "src": "../../assets/library/a-portrait-shot-of-a-safe-seating-area.jpg",
     "width": 887,
     "height": 1300
   },
   "alt": "• A portrait shot of a safe seating area featuring a dark wood clad wall, two mossy green high-back upholstered armchairs, plants, and soft ambient sunlight.",
-  "link": "https://unsplash.com/@marvelous?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@marvelous?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "6b3c1ce2-b220-4e8d-a8a9-ed77b084e11e"
 }

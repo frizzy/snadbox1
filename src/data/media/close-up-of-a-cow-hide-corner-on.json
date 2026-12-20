@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d3d5d1-cow-hide-wood-floor.jpg",
+    "src": "../../assets/library/close-up-of-a-cow-hide-corner-on.jpg",
     "width": 1700,
     "height": 1133
   },
-  "alt": "Close up of a cow hide corner on a wooden floor boards lit by sun."
+  "alt": "Close up of a cow hide corner on a wooden floor boards lit by sun.",
+  "locale": "en",
+  "translationKey": "1221b766-de86-48cb-9893-51b59b1617cb"
 }

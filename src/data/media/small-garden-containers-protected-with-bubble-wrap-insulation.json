@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/df75d8-diy-bubble-wrapp-mini-greenhouse-containers.webp",
+    "src": "../../assets/library/small-garden-containers-protected-with-bubble-wrap-insulation.webp",
     "width": 1500,
     "height": 999
   },
-  "alt": "Small garden containers protected with bubble wrap insulation on a sheltered porch to extend the growing season"
+  "alt": "Small garden containers protected with bubble wrap insulation on a sheltered porch to extend the growing season",
+  "locale": "en",
+  "translationKey": "a52743bf-1273-4ca2-86ae-480277d3d64c"
 }

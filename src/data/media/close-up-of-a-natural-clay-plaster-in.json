@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ffc8e5-hand-touching-clay-wall.jpg",
+    "src": "../../assets/library/close-up-of-a-natural-clay-plaster-in.jpg",
     "width": 2300,
     "height": 1532
   },
-  "alt": "Close-up of a natural clay plaster in a neutral-toned biophilic setting."
+  "alt": "Close-up of a natural clay plaster in a neutral-toned biophilic setting.",
+  "locale": "en",
+  "translationKey": "e085d1b9-944f-4007-9796-db405fba8bdd"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4c2305-bath-front-final.jpg",
+    "src": "../../assets/library/bath-front-final.jpg",
     "width": 1752,
     "height": 1061
   },
-  "alt": "bath front final"
+  "alt": "bath front final",
+  "locale": "en",
+  "translationKey": "2e84de20-106b-482b-ab2a-c4532ac6aeb6"
 }

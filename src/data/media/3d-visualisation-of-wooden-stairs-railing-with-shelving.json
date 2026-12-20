@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/37a8e0-attic-stairs-design-railing.jpg",
+    "src": "../../assets/library/3d-visualisation-of-wooden-stairs-railing-with-shelving.jpg",
     "width": 1778,
     "height": 1000
   },
-  "alt": "3D visualisation of wooden stairs railing with shelving on one side, white carpet and an oblong mirror at the back"
+  "alt": "3D visualisation of wooden stairs railing with shelving on one side, white carpet and an oblong mirror at the back",
+  "locale": "en",
+  "translationKey": "d5230eed-25f2-41ad-8b7e-4ab28af4f7af"
 }

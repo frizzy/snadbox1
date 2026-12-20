@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/621533-lime-plaster-natural-cosy-corner.jpg",
+    "src": "../../assets/library/natural-interior-materials-including-wood-and-lime-plaster.jpg",
     "width": 1250,
     "height": 833
   },
   "alt": "Natural interior materials including wood and lime plaster supporting healthy indoor air",
-  "link": "https://unsplash.com/@bluefear?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@bluefear?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "9a3bce9f-8d76-420a-8698-f81b9ceba980"
 }

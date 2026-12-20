@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/417986-modern-cast-iron-accumulation-stove-living-room.jpg",
+    "src": "../../assets/library/a-medium-snippet-shot-of-a-modern-iron.jpg",
     "width": 1400,
     "height": 933
   },
   "alt": "A medium snippet shot of a modern iron heat accumulation fireplace insert with a burning fire inside a comfortable, warm boho-style lounge.",
-  "link": "https://unsplash.com/@seffen99?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@seffen99?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "a7ef1609-9f18-4e3a-9fe6-ccec46ceb4b3"
 }

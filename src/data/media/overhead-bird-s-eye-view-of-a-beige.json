@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5deade-carpet-spill-powder.jpg",
+    "src": "../../assets/library/overhead-bird-s-eye-view-of-a-beige.jpg",
     "width": 1230,
     "height": 820
   },
-  "alt": "Overhead bird's-eye view of a beige berber wool carpet with a powdery spill, multi-tonal yarn designed for durability and concealing everyday wear."
+  "alt": "Overhead bird's-eye view of a beige berber wool carpet with a powdery spill, multi-tonal yarn designed for durability and concealing everyday wear.",
+  "locale": "en",
+  "translationKey": "16eb7487-ae5d-47bb-8f99-79343fbacc0d"
 }

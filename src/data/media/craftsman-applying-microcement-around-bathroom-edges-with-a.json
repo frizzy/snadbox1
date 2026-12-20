@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/5d0418-man-applying-microcement-finish.jpg",
+    "src": "../../assets/library/craftsman-applying-microcement-around-bathroom-edges-with-a.jpg",
     "width": 1500,
     "height": 999
   },
   "alt": "Craftsman applying microcement around bathroom edges with a brush during installation.",
-  "link": "https://unsplash.com/@huutin23?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@huutin23?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "27ca4b8d-d163-41ec-adb6-0260ecd5daf7"
 }

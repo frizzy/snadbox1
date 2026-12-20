@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/412a7f-clay-banks-rlqwcbzjrcu-unsplash.jpg",
+    "src": "../../assets/library/clay-banks-rlqwcbzjrcu-unsplash.jpg",
     "width": 1950,
     "height": 1300
   },
   "alt": "clay banks rlqwcbzjrcu unsplash",
-  "link": "https://unsplash.com/@claybanks?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@claybanks?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "ae21ef10-8bb5-4173-8e73-729d2c8e04ca"
 }

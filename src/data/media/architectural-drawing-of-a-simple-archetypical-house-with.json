@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f5fe75-our-house-architecture-drawing.jpg",
+    "src": "../../assets/library/architectural-drawing-of-a-simple-archetypical-house-with.jpg",
     "width": 972,
     "height": 648
   },
-  "alt": "Architectural drawing of a simple archetypical house with a gable roof."
+  "alt": "Architectural drawing of a simple archetypical house with a gable roof.",
+  "locale": "en",
+  "translationKey": "ddfe4339-a943-4c01-9d91-67bf7120e4e4"
 }

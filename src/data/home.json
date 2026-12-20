@@ -44,5 +44,7 @@
     "height": 333,
     "alt": "Jana's signature"
   },
-  "featuredHeading": "Featured"
+  "featuredHeading": "Featured",
+  "locale": "en",
+  "translationKey": "61f6564d-e809-4372-85fc-2e7ae5947e01"
 }

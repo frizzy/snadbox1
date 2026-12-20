@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/57a1dd-moody-lamp-on-side-table.jpg",
+    "src": "../../assets/library/a-moody-interior-scene-of-a-lit-table.jpg",
     "width": 1500,
     "height": 1000
   },
-  "alt": "A moody interior scene of a lit table lamp in the foreground casting a warm glow down a dark wood-cladded hallway disappearing around a corner."
+  "alt": "A moody interior scene of a lit table lamp in the foreground casting a warm glow down a dark wood-cladded hallway disappearing around a corner.",
+  "locale": "en",
+  "translationKey": "cc507801-5767-437a-9b1a-1ccbd30d0c26"
 }

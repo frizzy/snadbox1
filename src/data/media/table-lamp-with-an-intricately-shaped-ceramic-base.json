@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/d88473-karolina-grabowska-ulh3-dlsxji-unsplash-3x2.jpg",
+    "src": "../../assets/library/table-lamp-with-an-intricately-shaped-ceramic-base.jpg",
     "width": 1650,
     "height": 1100
   },
   "alt": "Table lamp with an intricately shaped ceramic base in soft earthy tones, topped with a simple shade.",
-  "link": "https://www.westwing.de/grosse-keramik-tischlampe-gisella-137075.html"
+  "link": "https://www.westwing.de/grosse-keramik-tischlampe-gisella-137075.html",
+  "locale": "en",
+  "translationKey": "823aed9e-707e-45a6-8682-d915bf704b84"
 }

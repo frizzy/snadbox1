@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9a4716-graphwindclean.jpg",
+    "src": "../../assets/library/graphwindclean.jpg",
     "width": 1078,
     "height": 726
   },
-  "alt": "graphwindclean"
+  "alt": "graphwindclean",
+  "locale": "en",
+  "translationKey": "456dc4d3-bfb4-4a58-9140-977f8446b642"
 }

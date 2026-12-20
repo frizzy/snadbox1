@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1043a4-light-colour-temperature-kelvin-guide.jpg",
+    "src": "../../assets/library/light-colour-temperature-chart-showing-warm-neutral-and.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Light colour temperature chart showing warm, neutral and cool lighting measured in Kelvin"
+  "alt": "Light colour temperature chart showing warm, neutral and cool lighting measured in Kelvin",
+  "locale": "en",
+  "translationKey": "acda9fdb-2266-4ec5-8153-f8c96c52498b"
 }

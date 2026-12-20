@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1d793a-biophilic-layers-graphic.jpg",
+    "src": "../../assets/library/three-layer-diagram-illustrating-biophilic-design-nature-around.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Three-layer diagram illustrating biophilic design: nature around us, nature within the home, and human response, shown as nested organic forms with simple icons."
+  "alt": "Three-layer diagram illustrating biophilic design: nature around us, nature within the home, and human response, shown as nested organic forms with simple icons.",
+  "locale": "en",
+  "translationKey": "330b56e4-26d2-4f1d-9e21-3b9db1b10b98"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/9d0840-seamless-neutral-modern-bathroom.jpg",
+    "src": "../../assets/library/modern-bathroom-with-seamless-beige-microcement-surfaces-and.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Modern bathroom with seamless beige microcement surfaces and minimalist design.",
-  "link": "https://unsplash.com/photos/modern-bathroom-with-concrete-sink-and-black-faucet-Uq1Sa_lHmSA"
+  "link": "https://unsplash.com/photos/modern-bathroom-with-concrete-sink-and-black-faucet-Uq1Sa_lHmSA",
+  "locale": "en",
+  "translationKey": "02a456d5-5f3e-45bd-b59b-3a58bc8c671d"
 }

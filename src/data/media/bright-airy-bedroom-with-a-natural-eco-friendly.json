@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/ca4def-healthy-mattress-eco-bedroom.jpg",
+    "src": "../../assets/library/bright-airy-bedroom-with-a-natural-eco-friendly.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Bright, airy bedroom with a natural eco-friendly mattress on a double bed, soft sunlight streaming through a roof window.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "0e88a8a8-2138-4200-a488-faf6b72354ed"
 }

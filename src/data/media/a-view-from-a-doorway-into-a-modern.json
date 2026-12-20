@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/04447c-bedroom-layout-psychology-refuge-desk.jpg",
+    "src": "../../assets/library/a-view-from-a-doorway-into-a-modern.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "A view from a doorway into a modern bedroom featuring grey walls, soft cushions, and a white Scandinavian desk chair positioned against a solid wall to demonstrate the psychology of refuge.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "13478892-97b6-49c4-ba4c-fbc0fc4b558a"
 }

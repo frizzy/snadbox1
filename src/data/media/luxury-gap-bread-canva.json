@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0a69e6-luxury-gap-bread-canva.jpg",
+    "src": "../../assets/library/luxury-gap-bread-canva.jpg",
     "width": 1076,
     "height": 711
   },
-  "alt": "luxury gap bread canva"
+  "alt": "luxury gap bread canva",
+  "locale": "en",
+  "translationKey": "d509c259-30af-465e-bee0-4ae2b099b253"
 }

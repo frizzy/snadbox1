@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b7b34a-plates.jpg",
+    "src": "../../assets/library/plates.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "plates"
+  "alt": "plates",
+  "locale": "en",
+  "translationKey": "1cefcb5d-0539-4174-ad8a-c675cc40b3f1"
 }

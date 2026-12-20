@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/dab50c-natural-cross-breeze-diagram.jpg",
+    "src": "../../assets/library/technical-diagram-of-a-house-cross-section-showing.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Technical diagram of a house cross-section showing cross-ventilation with blue arrows for cool air intake and orange for warm air exhaust."
+  "alt": "Technical diagram of a house cross-section showing cross-ventilation with blue arrows for cool air intake and orange for warm air exhaust.",
+  "locale": "en",
+  "translationKey": "73f694bb-23a9-4a55-8c11-74887270ff90"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/948705-oil08.jpg",
+    "src": "../../assets/library/oil08.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "oil08"
+  "alt": "oil08",
+  "locale": "en",
+  "translationKey": "663b2fc3-bfa9-4a14-ae82-1cc9e6ecd5d3"
 }

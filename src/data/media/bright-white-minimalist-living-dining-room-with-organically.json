@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f606d3-minimalist-living-room-with-vase.webp",
+    "src": "../../assets/library/bright-white-minimalist-living-dining-room-with-organically.webp",
     "width": 1500,
     "height": 884
   },
-  "alt": "Bright white minimalist living-dining room with organically shaped sofa and armchairs, large sliding door leading to garden and modern art."
+  "alt": "Bright white minimalist living-dining room with organically shaped sofa and armchairs, large sliding door leading to garden and modern art.",
+  "locale": "en",
+  "translationKey": "c455b57a-18b2-47d1-8cbb-adc6c5bdda44"
 }

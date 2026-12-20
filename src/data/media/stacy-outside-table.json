@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1f9154-stacy-outside-table.jpg",
+    "src": "../../assets/library/stacy-outside-table.jpg",
     "width": 1300,
     "height": 1732
   },
-  "alt": "stacy outside table"
+  "alt": "stacy outside table",
+  "locale": "en",
+  "translationKey": "267501be-b353-4285-ad77-f3d554fbab1c"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8526f2-planted-carrot-protruding-from-soil.webp",
+    "src": "../../assets/library/oung-carrot-plants-growing-in-a-small-container.webp",
     "width": 1700,
     "height": 1132
   },
-  "alt": "oung carrot plants growing in a small container garden with green leaves emerging from the soil"
+  "alt": "oung carrot plants growing in a small container garden with green leaves emerging from the soil",
+  "locale": "en",
+  "translationKey": "d11a6a97-e158-4df7-b156-f7869557c530"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/6acfaa-wheelchair-accessibility-infographic.jpg",
+    "src": "../../assets/library/a-simple-graphic-with-measurements-for-wheelchair-turning.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "A simple graphic with measurements for wheelchair turning circle, minimum door width, reach zones and bed height."
+  "alt": "A simple graphic with measurements for wheelchair turning circle, minimum door width, reach zones and bed height.",
+  "locale": "en",
+  "translationKey": "e9ff9b9a-3087-4bf9-beba-a558fdbbb61d"
 }

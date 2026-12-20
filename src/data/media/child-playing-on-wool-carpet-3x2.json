@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/88276f-child-playing-on-wool-carpet-3x2.webp",
+    "src": "../../assets/library/child-playing-on-wool-carpet-3x2.webp",
     "width": 1488,
     "height": 992
   },
-  "alt": "Can Wool Carpeting Fix the Thirsty, Dehydrated Air of a Dry-Walled Attic?"
+  "alt": "Can Wool Carpeting Fix the Thirsty, Dehydrated Air of a Dry-Walled Attic?",
+  "locale": "en",
+  "translationKey": "936a6ab0-82e3-4e70-a384-d78d6f238c89"
 }

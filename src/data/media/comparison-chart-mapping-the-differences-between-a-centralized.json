@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2fa3f4-centralised-vs-decentralised-ventilation-graphic.jpg",
+    "src": "../../assets/library/comparison-chart-mapping-the-differences-between-a-centralized.jpg",
     "width": 800,
     "height": 2000
   },
-  "alt": "Comparison chart mapping the differences between a centralized HRV system and decentralized ventilation options for healthy homes, comparing upfront cost, filter upkeep, heat exchanger cleaning, failure risk, and house suitability."
+  "alt": "Comparison chart mapping the differences between a centralized HRV system and decentralized ventilation options for healthy homes, comparing upfront cost, filter upkeep, heat exchanger cleaning, failure risk, and house suitability.",
+  "locale": "en",
+  "translationKey": "61141929-78f4-4a25-9d7c-9bec0e19f0e6"
 }

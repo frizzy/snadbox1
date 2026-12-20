@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/847756-infographic-moisture.jpg",
+    "src": "../../assets/library/infographic-moisture.jpg",
     "width": 1078,
     "height": 727
   },
-  "alt": "infographic moisture"
+  "alt": "infographic moisture",
+  "locale": "en",
+  "translationKey": "f3356fb5-6a92-4c4d-945f-f677eb3e007c"
 }

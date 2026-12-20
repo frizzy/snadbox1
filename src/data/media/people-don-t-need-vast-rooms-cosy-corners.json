@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/daf2d4-jason-leung-unsplash-01.jpg",
+    "src": "../../assets/library/people-don-t-need-vast-rooms-cosy-corners.jpg",
     "width": 1650,
     "height": 1100
   },
   "alt": "People don’t need vast rooms — cosy corners and time together matter more.",
-  "link": "https://unsplash.com/@ninjason?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@ninjason?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "3a39cbb9-d30f-4efd-bb60-db8ac35f2db9"
 }

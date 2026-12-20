@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d25531-bathfbmainreto.jpg",
+    "src": "../../assets/library/modern-bathroom-with-a-round-mirror-beige-cabinetry.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "Modern bathroom with a round mirror, beige cabinetry, white sink, stack of towels, glass shower with tiles, toilet, and minimal decor."
+  "alt": "Modern bathroom with a round mirror, beige cabinetry, white sink, stack of towels, glass shower with tiles, toilet, and minimal decor.",
+  "locale": "en",
+  "translationKey": "33e13d24-e923-423a-b176-2d72953cfb09"
 }

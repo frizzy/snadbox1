@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/741c2a-fresh-air-curtain-hero-3x2.jpg",
+    "src": "../../assets/library/sunlit-room-with-open-window-tall-leafy-plant.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Sunlit room with open window, tall leafy plant and light curtains moving in fresh air"
+  "alt": "Sunlit room with open window, tall leafy plant and light curtains moving in fresh air",
+  "locale": "en",
+  "translationKey": "1a838b60-e4d5-402d-801e-35615fe4b3c7"
 }

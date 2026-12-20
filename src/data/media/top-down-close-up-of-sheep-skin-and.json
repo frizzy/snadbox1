@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/dee9a1-wool-rug-sheepskin.jpg",
+    "src": "../../assets/library/top-down-close-up-of-sheep-skin-and.jpg",
     "width": 1500,
     "height": 999
   },
-  "alt": "Top down close-up of sheep skin and wool rug for cosy eco-friendly home textiles."
+  "alt": "Top down close-up of sheep skin and wool rug for cosy eco-friendly home textiles.",
+  "locale": "en",
+  "translationKey": "66cd2d5d-2263-42e9-8067-dac1717968c9"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5048f8-mould-prevention-graphic.jpg",
+    "src": "../../assets/library/mini-infographic-summarizing-mould-prevention-steps-ventilate-dry.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Mini infographic summarizing mould prevention steps: ventilate, dry surfaces, maintain steady heat and insulation, fix leaks, and monitor humidity levels."
+  "alt": "Mini infographic summarizing mould prevention steps: ventilate, dry surfaces, maintain steady heat and insulation, fix leaks, and monitor humidity levels.",
+  "locale": "en",
+  "translationKey": "3b64f7e0-b2b2-499c-8a38-a73f1c7df6c9"
 }

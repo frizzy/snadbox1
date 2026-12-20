@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/d4b127-photo-by-hannah-skelly-on-unsplash-01.jpg",
+    "src": "../../assets/library/bright-white-studio-apartment-with-large-windows-and.jpg",
     "width": 1600,
     "height": 1144
   },
   "alt": "Bright white studio apartment with large windows and sunlight, showing a simple dining table and two chairs.",
-  "link": "https://unsplash.com/@ivelisseskelly"
+  "link": "https://unsplash.com/@ivelisseskelly",
+  "locale": "en",
+  "translationKey": "4830bcf3-0776-412e-8f9c-c9b515f040ab"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0dd20c-caspian-sage.jpg",
+    "src": "../../assets/library/caspian-sage.jpg",
     "width": 599,
     "height": 900
   },
-  "alt": "Caspian sage"
+  "alt": "Caspian sage",
+  "locale": "en",
+  "translationKey": "4bfcd168-e147-4abb-9d9d-86e25ce1043b"
 }

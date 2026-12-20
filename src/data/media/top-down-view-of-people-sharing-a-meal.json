@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/3176e5-shared-meal-dining-table-gathering.webp",
+    "src": "../../assets/library/top-down-view-of-people-sharing-a-meal.webp",
     "width": 1360,
     "height": 906
   },
   "alt": "Top-down view of people sharing a meal around a rustic wooden dining table.",
-  "link": "https://unsplash.com/@unsplashbydan?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@unsplashbydan?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "ebfad203-d49d-491d-bb35-fd1b4f1c89ae"
 }

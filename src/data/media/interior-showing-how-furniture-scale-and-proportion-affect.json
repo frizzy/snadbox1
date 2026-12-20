@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/5a0dab-interior-design-scale-furniture-room-size.webp",
+    "src": "../../assets/library/interior-showing-how-furniture-scale-and-proportion-affect.webp",
     "width": 1600,
     "height": 1066
   },
   "alt": "Interior showing how furniture scale and proportion affect how spacious a room feels.",
-  "link": "https://unsplash.com/@prydumanodesign?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@prydumanodesign?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "af5566cb-dcd1-42e3-8ce7-78c39d9afb24"
 }

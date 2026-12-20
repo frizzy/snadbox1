@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7daae9-cleaningretouched.jpg",
+    "src": "../../assets/library/cleaningretouched.jpg",
     "width": 1859,
     "height": 1221
   },
-  "alt": "cleaningretouched"
+  "alt": "cleaningretouched",
+  "locale": "en",
+  "translationKey": "0186a402-5aaf-4177-8a60-cfaf3e8cfda5"
 }

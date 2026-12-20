@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/7982de-small-modern-bungalow-architecture-hero.jpg",
+    "src": "../../assets/library/exterior-view-of-a-small-modern-bungalow-featuring.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Exterior view of a small modern bungalow featuring warm wood cladding and a large glazed patio that blends indoor and outdoor living.",
-  "link": "https://unsplash.com/@theposi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@theposi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "a6340fcd-026c-45dd-8323-8b865bed88d0"
 }

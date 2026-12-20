@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/de03f9-vista-through-bedrooms.jpg",
+    "src": "../../assets/library/bedroom-with-aligned-interior-doors-and-a-bright.jpg",
     "width": 939,
     "height": 1410
   },
-  "alt": "Bedroom with aligned interior doors and a bright window, creating a visual axis towards outdoor space beyond the room"
+  "alt": "Bedroom with aligned interior doors and a bright window, creating a visual axis towards outdoor space beyond the room",
+  "locale": "en",
+  "translationKey": "6af0c51e-7312-4364-acd8-919ccad40870"
 }

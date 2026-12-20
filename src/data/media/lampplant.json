@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/62306b-lampplant.jpg",
+    "src": "../../assets/library/lampplant.jpg",
     "width": 1400,
     "height": 1054
   },
-  "alt": "lampplant"
+  "alt": "lampplant",
+  "locale": "en",
+  "translationKey": "1d615df1-0ea1-4019-bcde-4d333146d301"
 }

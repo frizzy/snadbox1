@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/59c757-compost.jpg",
+    "src": "../../assets/library/compost.jpg",
     "width": 1080,
     "height": 888
   },
-  "alt": "compost"
+  "alt": "compost",
+  "locale": "en",
+  "translationKey": "2247fc92-3255-4c6c-b618-3ff81dd0ca91"
 }

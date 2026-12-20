@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/cd1586-flow-through-open-concept-interior.jpg",
+    "src": "../../assets/library/wide-open-white-double-doors-between-dining-room.jpg",
     "width": 1600,
     "height": 1066
   },
   "alt": "Wide open white double doors between dining room and bedroom in a modern interior, creating an inviting transitional view",
-  "link": "https://unsplash.com/@alextyson195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@alextyson195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "80170d89-676a-47d3-bf77-f629f4037795"
 }

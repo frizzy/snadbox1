@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/47c474-architecture-first-graphic.jpg",
+    "src": "../../assets/library/graphic-showing-architecture-first-design-principles-passive-solar.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Graphic showing “Architecture First” design principles: passive solar orientation, functional layout, and technology layered on top."
+  "alt": "Graphic showing “Architecture First” design principles: passive solar orientation, functional layout, and technology layered on top.",
+  "locale": "en",
+  "translationKey": "53668b5a-3ef2-4e8b-81f1-789772dd878c"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/97522e-open-cook-book-on-kitchen-counter.jpg",
+    "src": "../../assets/library/open-cookbook-on-a-kitchen-counter-illuminated-by.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Open cookbook on a kitchen counter illuminated by bright midday sun, highlighting functional kitchen layout tips.",
-  "link": "https://unsplash.com/@anniespratt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@anniespratt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "5ceac20e-00ec-4f92-a991-a9220abd6a1a"
 }

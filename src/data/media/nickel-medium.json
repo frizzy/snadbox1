@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1e9faf-nickel-medium.jpg",
+    "src": "../../assets/library/nickel-medium.jpg",
     "width": 640,
     "height": 640
   },
-  "alt": "nickel medium"
+  "alt": "nickel medium",
+  "locale": "en",
+  "translationKey": "6f8b35ee-4306-491e-bcf2-72e3ebd5f1c1"
 }

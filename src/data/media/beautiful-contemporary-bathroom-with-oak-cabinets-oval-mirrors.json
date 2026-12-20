@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/449673-contemporarybathroom.webp",
+    "src": "../../assets/library/beautiful-contemporary-bathroom-with-oak-cabinets-oval-mirrors.webp",
     "width": 1280,
     "height": 720
   },
-  "alt": "Beautiful contemporary bathroom with oak cabinets, oval mirrors, wood cladded ceiling and globe lights"
+  "alt": "Beautiful contemporary bathroom with oak cabinets, oval mirrors, wood cladded ceiling and globe lights",
+  "locale": "en",
+  "translationKey": "3f8f7226-481c-4f33-a61e-2f103a1bd25e"
 }

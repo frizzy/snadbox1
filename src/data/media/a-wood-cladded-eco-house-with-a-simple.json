@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a84ce1-our-house-front-hill-3x2.jpg",
+    "src": "../../assets/library/a-wood-cladded-eco-house-with-a-simple.jpg",
     "width": 1300,
     "height": 862
   },
-  "alt": "A wood-cladded eco-house with a simple gable rood and a blue front door set in a lovely outdoor greenery."
+  "alt": "A wood-cladded eco-house with a simple gable rood and a blue front door set in a lovely outdoor greenery.",
+  "locale": "en",
+  "translationKey": "5f3230b0-4824-4c66-9c89-fe92eb5dc4c1"
 }

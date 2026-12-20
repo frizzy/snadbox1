@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b5aa38-kartelghostchair.jpg",
+    "src": "../../assets/library/kartelghostchair.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "kartelghostchair"
+  "alt": "kartelghostchair",
+  "locale": "en",
+  "translationKey": "3c4b7878-8d36-4072-ac2d-22c53d3deaf3"
 }

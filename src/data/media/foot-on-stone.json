@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/00a5cb-foot-on-stone.jpg",
+    "src": "../../assets/library/foot-on-stone.jpg",
     "width": 1800,
     "height": 1257
   },
-  "alt": "foot on stone"
+  "alt": "foot on stone",
+  "locale": "en",
+  "translationKey": "4e954774-8374-41df-94c9-def6a876a9e0"
 }

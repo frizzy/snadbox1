@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cee642-xmas-candle-lighting.jpg",
+    "src": "../../assets/library/hand-lighting-a-soy-candle-surrounded-by-natural.jpg",
     "width": 1187,
     "height": 831
   },
-  "alt": "Hand lighting a soy candle surrounded by natural festive decorations, symbolizing holiday rituals and moments of calm."
+  "alt": "Hand lighting a soy candle surrounded by natural festive decorations, symbolizing holiday rituals and moments of calm.",
+  "locale": "en",
+  "translationKey": "bf163629-f014-478d-aa6f-55a814cb202b"
 }

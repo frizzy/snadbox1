@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/292902-attic-study-design-window.jpg",
+    "src": "../../assets/library/a-wood-cladded-attic-living-room-with-white.jpg",
     "width": 1777,
     "height": 1000
   },
-  "alt": "A wood cladded attic living room with white sofa, square wooden coffee table and two leather chairs"
+  "alt": "A wood cladded attic living room with white sofa, square wooden coffee table and two leather chairs",
+  "locale": "en",
+  "translationKey": "d6a3eb44-6644-4897-bd29-d8c5e257512c"
 }

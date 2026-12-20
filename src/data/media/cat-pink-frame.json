@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2404e6-cat-pink-frame.jpg",
+    "src": "../../assets/library/cat-pink-frame.jpg",
     "width": 1098,
     "height": 1500
   },
-  "alt": "cat pink frame"
+  "alt": "cat pink frame",
+  "locale": "en",
+  "translationKey": "098b9aaf-7f85-4bb8-9060-813d9ee862b4"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d85ed5-smart-lighting-app-screen.jpg",
+    "src": "../../assets/library/smart-lighting-app-controlling-led-bulbs-brightness-and.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Smart lighting app controlling LED bulbs, brightness and colour temperature at home"
+  "alt": "Smart lighting app controlling LED bulbs, brightness and colour temperature at home",
+  "locale": "en",
+  "translationKey": "c4e32c97-b1aa-4937-a0fb-0d650d807c8f"
 }

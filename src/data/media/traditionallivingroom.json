@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/771373-traditionallivingroom.jpg",
+    "src": "../../assets/library/traditionallivingroom.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "traditionallivingroom"
+  "alt": "traditionallivingroom",
+  "locale": "en",
+  "translationKey": "293f8e13-df61-4fe2-b91f-5b713d65cb7c"
 }

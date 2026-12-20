@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/e25ea3-lan-gao-q8-8dc0wiai-unsplash.jpg",
+    "src": "../../assets/library/peace-lily-with-glossy-green-leaves-and-elegant.jpg",
     "width": 1800,
     "height": 1174
   },
   "alt": "Peace Lily with glossy green leaves and elegant white blooms.",
-  "link": "https://unsplash.com/@langao?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@langao?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "86adf1f2-1133-475f-9cf5-7ce06ef42221"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e0925a-brass-side-table-with-storage.jpg",
+    "src": "../../assets/library/a-circular-brass-side-table-featuring-a-discreet.jpg",
     "width": 1650,
     "height": 1100
   },
-  "alt": "A circular brass side table featuring a discreet hidden storage compartment beneath the tabletop."
+  "alt": "A circular brass side table featuring a discreet hidden storage compartment beneath the tabletop.",
+  "locale": "en",
+  "translationKey": "257598bf-5beb-410c-9c45-6972bfab5b42"
 }

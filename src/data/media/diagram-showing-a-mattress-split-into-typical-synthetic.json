@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ef0ea8-eco-mattress-layers-graphic.jpg",
+    "src": "../../assets/library/diagram-showing-a-mattress-split-into-typical-synthetic.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Diagram showing a mattress split into typical synthetic layers and healthier eco-friendly layers including latex, wool, and coconut fibre."
+  "alt": "Diagram showing a mattress split into typical synthetic layers and healthier eco-friendly layers including latex, wool, and coconut fibre.",
+  "locale": "en",
+  "translationKey": "712661f0-1de5-4d01-b473-e8b899986b49"
 }

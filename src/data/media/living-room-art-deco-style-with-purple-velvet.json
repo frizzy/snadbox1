@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/799fc1-artdecoliving.jpg",
+    "src": "../../assets/library/living-room-art-deco-style-with-purple-velvet.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "Living room art deco style with purple velvet sofa, black door and trims, mirrors and round glass coffee table"
+  "alt": "Living room art deco style with purple velvet sofa, black door and trims, mirrors and round glass coffee table",
+  "locale": "en",
+  "translationKey": "842de8a6-d119-4ee1-b844-322dcb3c604b"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/6943df-mediterranean-shutters-half-opened-neutral-beige.jpg",
+    "src": "../../assets/library/close-up-of-open-wooden-window-shutters-on.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Close-up of open wooden window shutters on a stone building, illustrating flexible external shading.",
-  "link": "https://unsplash.com/@just_amelo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@just_amelo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "898612b4-b635-49ee-95f1-26bcb35e0748"
 }

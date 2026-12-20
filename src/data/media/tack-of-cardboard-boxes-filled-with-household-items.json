@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9366cb-piles-oif-boxes.jpg",
+    "src": "../../assets/library/tack-of-cardboard-boxes-filled-with-household-items.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "tack of cardboard boxes filled with household items, showing clutter and storage buildup."
+  "alt": "tack of cardboard boxes filled with household items, showing clutter and storage buildup.",
+  "locale": "en",
+  "translationKey": "2fa74c42-7f3b-4117-9b10-65364037812f"
 }

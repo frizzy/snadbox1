@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0f6dc1-midcenturyliving01.jpg",
+    "src": "../../assets/library/bright-mid-century-modern-living-room-white-sofa.jpg",
     "width": 1250,
     "height": 762
   },
-  "alt": "Bright mid century modern living room, white sofa, round wooden table, crystal chandelier and oak wooden floor"
+  "alt": "Bright mid century modern living room, white sofa, round wooden table, crystal chandelier and oak wooden floor",
+  "locale": "en",
+  "translationKey": "34b9a8e9-9a3c-4ab0-9033-ee9dd7c63d46"
 }

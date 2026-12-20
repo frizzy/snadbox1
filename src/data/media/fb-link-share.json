@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4caef7-fb-link-share.jpg",
+    "src": "../../assets/library/fb-link-share.jpg",
     "width": 1019,
     "height": 603
   },
-  "alt": "fb link share"
+  "alt": "fb link share",
+  "locale": "en",
+  "translationKey": "fe3060ba-5617-4617-8c27-7a9a816faadd"
 }

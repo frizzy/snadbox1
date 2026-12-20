@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/985646-cladded-exterior-window-design-render.webp",
+    "src": "../../assets/library/wooden-house-facade-with-white-muntin-windows-matching.webp",
     "width": 1800,
     "height": 1013
   },
-  "alt": "Wooden house facade with white muntin windows matching a white fence, showcasing intentional un-uniformity and traditional architectural details."
+  "alt": "Wooden house facade with white muntin windows matching a white fence, showcasing intentional un-uniformity and traditional architectural details.",
+  "locale": "en",
+  "translationKey": "d85bcec1-24ff-402e-a223-0de96f98642e"
 }

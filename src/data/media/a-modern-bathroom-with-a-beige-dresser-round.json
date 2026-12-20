@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/62c8d4-bathfbreto.jpg",
+    "src": "../../assets/library/a-modern-bathroom-with-a-beige-dresser-round.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "A modern bathroom with a beige dresser, round mirror, white vessel sink, toiletries, a towel rack with a white towel, and shelves with folded towels and baskets."
+  "alt": "A modern bathroom with a beige dresser, round mirror, white vessel sink, toiletries, a towel rack with a white towel, and shelves with folded towels and baskets.",
+  "locale": "en",
+  "translationKey": "3b08c158-52e5-4c35-b0a4-2a5f698b71d2"
 }

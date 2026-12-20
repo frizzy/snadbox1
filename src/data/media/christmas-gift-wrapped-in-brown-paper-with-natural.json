@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/612f0e-xmas-present.jpg",
+    "src": "../../assets/library/christmas-gift-wrapped-in-brown-paper-with-natural.jpg",
     "width": 1299,
     "height": 921
   },
-  "alt": "Christmas gift wrapped in brown paper with natural twine, wooden beads, and pine sprigs for eco-friendly festive wrapping inspiration."
+  "alt": "Christmas gift wrapped in brown paper with natural twine, wooden beads, and pine sprigs for eco-friendly festive wrapping inspiration.",
+  "locale": "en",
+  "translationKey": "2fcf318d-b4a7-4212-991a-1023e0a19a66"
 }

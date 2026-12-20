@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1b53e8-framecleanex.jpg",
+    "src": "../../assets/library/framecleanex.jpg",
     "width": 1080,
     "height": 809
   },
-  "alt": "framecleanex"
+  "alt": "framecleanex",
+  "locale": "en",
+  "translationKey": "40d11f4c-84fc-4c8d-b3ad-f2a3bb12fc31"
 }

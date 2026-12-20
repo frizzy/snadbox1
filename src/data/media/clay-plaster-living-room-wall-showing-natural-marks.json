@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cf78cf-clay-plaster-wall-after-10-years-crayoon-chipping.webp",
+    "src": "../../assets/library/clay-plaster-living-room-wall-showing-natural-marks.webp",
     "width": 1800,
     "height": 1199
   },
-  "alt": "Clay plaster living room wall showing natural marks and signs of family life after ten years"
+  "alt": "Clay plaster living room wall showing natural marks and signs of family life after ten years",
+  "locale": "en",
+  "translationKey": "a217cc71-ec8f-4c21-9943-20b421ded142"
 }

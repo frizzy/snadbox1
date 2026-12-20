@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/fbae48-brass-side-table.jpg",
+    "src": "../../assets/library/round-brass-side-table-with-hidden-storage-styled.jpg",
     "width": 1336,
     "height": 890
   },
-  "alt": "Round brass side table with hidden storage, styled with deco"
+  "alt": "Round brass side table with hidden storage, styled with deco",
+  "locale": "en",
+  "translationKey": "523696eb-54ed-472a-b4be-5a49281517cf"
 }

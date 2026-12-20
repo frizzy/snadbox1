@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/88d86b-our-old-house-front.jpg",
+    "src": "../../assets/library/a-150-year-old-house-set-for-demolishing.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "A 150 year old house set for demolishing and leaving space for a new eco-build."
+  "alt": "A 150 year old house set for demolishing and leaving space for a new eco-build.",
+  "locale": "en",
+  "translationKey": "07228491-9bb5-4d84-9ada-4436f783cf74"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a2da16-cushions-layered-fabrics-sheepskin-3x2.jpg",
+    "src": "../../assets/library/cotton-fabric-and-sheepskin-textures-in-natural-sunlight.jpg",
     "width": 1600,
     "height": 1066
   },
-  "alt": "Cotton fabric and sheepskin textures in natural sunlight, close-up of soft home textiles."
+  "alt": "Cotton fabric and sheepskin textures in natural sunlight, close-up of soft home textiles.",
+  "locale": "en",
+  "translationKey": "f2cd0be0-7b44-464c-a884-dd9aed4a8653"
 }

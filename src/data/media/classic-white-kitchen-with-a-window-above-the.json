@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cdaeae-oil04.jpg",
+    "src": "../../assets/library/classic-white-kitchen-with-a-window-above-the.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "Classic white kitchen with a window above the sink and shiny freshly oiled wooden counter tops"
+  "alt": "Classic white kitchen with a window above the sink and shiny freshly oiled wooden counter tops",
+  "locale": "en",
+  "translationKey": "c1919cd2-d878-485e-bb0d-b53041ce1a81"
 }

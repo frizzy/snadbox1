@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/779d36-house-front-path.jpg",
+    "src": "../../assets/library/house-front-path.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "house front path"
+  "alt": "house front path",
+  "locale": "en",
+  "translationKey": "b77cb209-602b-4bb5-a9af-961be9ac76e6"
 }

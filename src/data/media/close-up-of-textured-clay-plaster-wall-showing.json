@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/86601f-chips-in-clay-plaster-wall-imperfections.webp",
+    "src": "../../assets/library/close-up-of-textured-clay-plaster-wall-showing.webp",
     "width": 933,
     "height": 1400
   },
-  "alt": "Close-up of textured clay plaster wall showing small marks and natural imperfections"
+  "alt": "Close-up of textured clay plaster wall showing small marks and natural imperfections",
+  "locale": "en",
+  "translationKey": "b95e4614-ac81-4e00-ad67-ffad8c6a2ab9"
 }

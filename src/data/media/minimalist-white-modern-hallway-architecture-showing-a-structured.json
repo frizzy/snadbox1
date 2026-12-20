@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/769c36-minimalist-arched-hallway-corridor-transition.jpg",
+    "src": "../../assets/library/minimalist-white-modern-hallway-architecture-showing-a-structured.jpg",
     "width": 2000,
     "height": 1333
   },
   "alt": "Minimalist white modern hallway architecture showing a structured corridor transition with arched floor mirror",
-  "link": "https://unsplash.com/@iistyle?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@iistyle?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "d1733c74-9ff2-40ed-b6ef-3485ca762fcc"
 }

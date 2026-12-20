@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f532d9-our-land-back-garden.jpg",
+    "src": "../../assets/library/old-wooden-barn-in-a-picturesque-garden-with.jpg",
     "width": 1100,
     "height": 733
   },
-  "alt": "Old wooden barn in a picturesque garden with trees and lush grass, the perfect building site for an eco home."
+  "alt": "Old wooden barn in a picturesque garden with trees and lush grass, the perfect building site for an eco home.",
+  "locale": "en",
+  "translationKey": "c52b7b3f-5a89-4f3a-9705-00af22cbced0"
 }

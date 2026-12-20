@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f48665-blueprint-of-refuge-interior-layout-diagram.jpg",
+    "src": "../../assets/library/a-minimalist-3-2-diagram-titled-the-blueprint.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "A minimalist 3:2 diagram titled The Blueprint of Refuge, illustrating a spatial psychology framework for a secure interior home layout with pointer lines to key design pillars."
+  "alt": "A minimalist 3:2 diagram titled The Blueprint of Refuge, illustrating a spatial psychology framework for a secure interior home layout with pointer lines to key design pillars.",
+  "locale": "en",
+  "translationKey": "0a7a7b3e-765c-485b-9af1-10ed0c85cb77"
 }

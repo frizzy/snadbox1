@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/712a1c-red-ribbon-mocha.png",
+    "src": "../../assets/library/red-ribbon-mocha.png",
     "width": 1800,
     "height": 1200
   },
-  "alt": "red ribbon mocha"
+  "alt": "red ribbon mocha",
+  "locale": "en",
+  "translationKey": "c31a7420-fc09-41d6-86e8-d085265569f1"
 }

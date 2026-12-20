@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/781864-warm-xmas-lights-snow-flake.jpg",
+    "src": "../../assets/library/close-up-of-christmas-lights-showing-warm-and.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Close-up of Christmas lights showing warm and cool colour temperature differences"
+  "alt": "Close-up of Christmas lights showing warm and cool colour temperature differences",
+  "locale": "en",
+  "translationKey": "4d966799-9719-47d5-bcec-65fc2e77a9c4"
 }

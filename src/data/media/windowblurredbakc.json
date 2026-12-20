@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7aaaf1-windowblurredbakc.jpg",
+    "src": "../../assets/library/windowblurredbakc.jpg",
     "width": 1628,
     "height": 1136
   },
-  "alt": "windowblurredbakc"
+  "alt": "windowblurredbakc",
+  "locale": "en",
+  "translationKey": "bfcc075a-0460-4f06-b3b7-21d7e14458df"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/6be463-building-our-home-clay-walls-family-life.webp",
+    "src": "../../assets/library/woman-preparing-a-clay-plaster-wall-for-painting.webp",
     "width": 793,
     "height": 1189
   },
-  "alt": "Woman preparing a clay plaster wall for painting while carrying a baby during home construction"
+  "alt": "Woman preparing a clay plaster wall for painting while carrying a baby during home construction",
+  "locale": "en",
+  "translationKey": "7d4d79e1-c721-4e67-872f-3c9dbb75d708"
 }

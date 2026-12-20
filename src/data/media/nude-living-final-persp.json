@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/fa9cc1-nude-living-final-persp.jpg",
+    "src": "../../assets/library/nude-living-final-persp.jpg",
     "width": 1786,
     "height": 1080
   },
-  "alt": "nude living final persp"
+  "alt": "nude living final persp",
+  "locale": "en",
+  "translationKey": "9863cdbc-54ce-49e8-bd15-b76dfc54981e"
 }

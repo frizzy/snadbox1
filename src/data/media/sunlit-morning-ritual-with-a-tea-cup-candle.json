@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2ad6c0-holistic-home-calm-candle-mug-plants-3x2.jpg.jpg",
+    "src": "../../assets/library/sunlit-morning-ritual-with-a-tea-cup-candle.jpg",
     "width": 1400,
     "height": 932
   },
-  "alt": "Sunlit morning ritual with a tea cup, candle, and green plants on open books, representing holistic interior design atmosphere."
+  "alt": "Sunlit morning ritual with a tea cup, candle, and green plants on open books, representing holistic interior design atmosphere.",
+  "locale": "en",
+  "translationKey": "6b7e44c4-9531-4406-aca0-27fb5d753fe6"
 }

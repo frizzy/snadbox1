@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/7e5175-fresh-air-outdoor-windows-garden-opening.jpg",
+    "src": "../../assets/library/open-terrace-windows-connecting-home-interior-with-garden.jpg",
     "width": 1300,
     "height": 866
   },
   "alt": "Open terrace windows connecting home interior with garden and fresh outdoor air",
-  "link": "https://unsplash.com/@lifeinkorea?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lifeinkorea?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "5196ebdf-19c6-475f-b8f5-69f40de8e719"
 }

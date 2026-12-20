@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/116e61-courgette-cucumber-plants-in-raised-container.webp",
+    "src": "../../assets/library/lush-courgette-and-cucumber-plants-growing-in-a.webp",
     "width": 1700,
     "height": 1133
   },
-  "alt": "Lush courgette and cucumber plants growing in a small DIY container garden"
+  "alt": "Lush courgette and cucumber plants growing in a small DIY container garden",
+  "locale": "en",
+  "translationKey": "14dcd344-b99d-43cc-ae71-b57eceeb1a9f"
 }

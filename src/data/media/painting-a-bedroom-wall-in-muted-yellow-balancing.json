@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/98fe65-yellow-bedroom-painting.jpg",
+    "src": "../../assets/library/painting-a-bedroom-wall-in-muted-yellow-balancing.jpg",
     "width": 1000,
     "height": 1500
   },
-  "alt": "Painting a bedroom wall in muted yellow, balancing on a friend’s shoulders, an early home-making moment"
+  "alt": "Painting a bedroom wall in muted yellow, balancing on a friend’s shoulders, an early home-making moment",
+  "locale": "en",
+  "translationKey": "50a5ef9c-91e2-42a3-bf75-357160c7fbf7"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/9184ff-linen-blind-close-up-with-small-succulent.jpg",
+    "src": "../../assets/library/close-up-of-linen-blinds-partially-closed-behind.jpg",
     "width": 1000,
     "height": 1500
   },
   "alt": "Close-up of linen blinds partially closed behind a small indoor plant on a windowsill.",
-  "link": "https://unsplash.com/@r_manu?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@r_manu?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "027942a0-6ab2-438b-933b-a4f5f3c6f287"
 }

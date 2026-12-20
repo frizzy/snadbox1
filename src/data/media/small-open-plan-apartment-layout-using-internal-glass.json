@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/395853-open-plan-apartment-zoning-transitional-rooms.jpg",
+    "src": "../../assets/library/small-open-plan-apartment-layout-using-internal-glass.jpg",
     "width": 1300,
     "height": 866
   },
   "alt": "Small open plan apartment layout using internal glass partitions to create transitional zones between rooms",
-  "link": "https://unsplash.com/@lauraadaiphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lauraadaiphoto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "d33d1e7e-0260-488d-a5fd-1607f3ed7b11"
 }

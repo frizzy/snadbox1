@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0e0348-blurred-dusting-shelf.jpg",
+    "src": "../../assets/library/blurred-dusting-shelf.jpg",
     "width": 1291,
     "height": 860
   },
-  "alt": "blurred dusting shelf"
+  "alt": "blurred dusting shelf",
+  "locale": "en",
+  "translationKey": "31aa366d-5503-4839-bbcc-db1114c69687"
 }

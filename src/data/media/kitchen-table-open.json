@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1611e1-kitchen-table-open.jpg",
+    "src": "../../assets/library/kitchen-table-open.jpg",
     "width": 1914,
     "height": 1200
   },
-  "alt": "kitchen table open"
+  "alt": "kitchen table open",
+  "locale": "en",
+  "translationKey": "66137b69-e230-4f8a-8d2d-481717c182e6"
 }

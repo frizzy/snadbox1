@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0d615d-enfilade-sequence-of-rooms-graphic.jpg",
+    "src": "../../assets/library/minimal-floor-plan-diagram-showing-a-linear-sequence.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Minimal floor plan diagram showing a linear sequence of aligned rooms with directional flow, illustrating enfilade spatial arrangement through connected interior spaces"
+  "alt": "Minimal floor plan diagram showing a linear sequence of aligned rooms with directional flow, illustrating enfilade spatial arrangement through connected interior spaces",
+  "locale": "en",
+  "translationKey": "245328f5-4dc7-44b3-8bef-c2cc904a4be3"
 }

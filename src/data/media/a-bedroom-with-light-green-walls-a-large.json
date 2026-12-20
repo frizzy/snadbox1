@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/231f83-sage-bedroom-xl.jpg",
+    "src": "../../assets/library/a-bedroom-with-light-green-walls-a-large.jpg",
     "width": 1920,
     "height": 1080
   },
-  "alt": "A bedroom with light green walls, a large bed with white bedding, two nightstands with lamps on each side, and hanging plants near a window with white curtains. A round mirror with a dark frame decorates the wall above the headboard."
+  "alt": "A bedroom with light green walls, a large bed with white bedding, two nightstands with lamps on each side, and hanging plants near a window with white curtains. A round mirror with a dark frame decorates the wall above the headboard.",
+  "locale": "en",
+  "translationKey": "0cb4a84d-d32f-4b50-b39e-636434bc0865"
 }

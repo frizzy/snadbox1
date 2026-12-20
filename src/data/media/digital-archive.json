@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/fce44e-digital-archive.jpg",
+    "src": "../../assets/library/digital-archive.jpg",
     "width": 1075,
     "height": 716
   },
-  "alt": "digital archive"
+  "alt": "digital archive",
+  "locale": "en",
+  "translationKey": "b8841dde-f6a8-4da9-99df-dc3f76c8b64f"
 }

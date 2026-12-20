@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0203c9-midcenturyliving.jpg",
+    "src": "../../assets/library/mid-century-modern-living-room-with-green-walls.jpg",
     "width": 1772,
     "height": 1080
   },
-  "alt": "Mid century modern living room with green walls, beige corner sofa, wall sconces and rose wood wall unit"
+  "alt": "Mid century modern living room with green walls, beige corner sofa, wall sconces and rose wood wall unit",
+  "locale": "en",
+  "translationKey": "2c5b5f19-70de-4837-af2e-cfd7e756a530"
 }

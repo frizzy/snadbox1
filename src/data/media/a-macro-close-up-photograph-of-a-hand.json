@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/6ef51d-basket-macro-acoustic-hero.webp",
+    "src": "../../assets/library/a-macro-close-up-photograph-of-a-hand.webp",
     "width": 1480,
     "height": 986
   },
-  "alt": "A macro close-up photograph of a hand-woven wicker basket resting against a textured wood-slatted wall in warm, natural daylight"
+  "alt": "A macro close-up photograph of a hand-woven wicker basket resting against a textured wood-slatted wall in warm, natural daylight",
+  "locale": "en",
+  "translationKey": "56f4fd57-31e8-4c2f-8b11-a41a248b55b2"
 }

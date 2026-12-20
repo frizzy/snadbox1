@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2982a7-sage-bedroom-final.jpg",
+    "src": "../../assets/library/a-cozy-bedroom-with-a-white-bed-nightstands.jpg",
     "width": 1920,
     "height": 1080
   },
-  "alt": "A cozy bedroom with a white bed, nightstands with lamps, a window with white curtains, a wall mirror surrounded by a sunburst frame, and hanging planters with greenery."
+  "alt": "A cozy bedroom with a white bed, nightstands with lamps, a window with white curtains, a wall mirror surrounded by a sunburst frame, and hanging planters with greenery.",
+  "locale": "en",
+  "translationKey": "03b62853-4f5e-4be0-bf7d-febe0f3e5cd6"
 }

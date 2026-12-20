@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a7afc7-building-eco-house-hero-4x3.jpg",
+    "src": "../../assets/library/top-down-view-of-architectural-plans-a-pen.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Top-down view of architectural plans, a pen, a keyboard, and a coffee mug on a table, illustrating eco-home design planning."
+  "alt": "Top-down view of architectural plans, a pen, a keyboard, and a coffee mug on a table, illustrating eco-home design planning.",
+  "locale": "en",
+  "translationKey": "a2935db6-7222-4ccf-982f-8a21cb86af1b"
 }

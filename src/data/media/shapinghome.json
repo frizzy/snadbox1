@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9af9e3-shapinghome.jpg",
+    "src": "../../assets/library/shapinghome.jpg",
     "width": 1080,
     "height": 726
   },
-  "alt": "shapinghome"
+  "alt": "shapinghome",
+  "locale": "en",
+  "translationKey": "5cb15fad-4400-41a2-af28-597833c2b8da"
 }

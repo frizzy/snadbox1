@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/53330d-woodclad.jpg",
+    "src": "../../assets/library/half-of-black-painting-hanging-on-spruce-cladded.jpg",
     "width": 1125,
     "height": 1500
   },
-  "alt": "Half of black painting hanging on spruce cladded wall"
+  "alt": "Half of black painting hanging on spruce cladded wall",
+  "locale": "en",
+  "translationKey": "97a9cd0a-4e3e-413c-a473-441a027ba31a"
 }

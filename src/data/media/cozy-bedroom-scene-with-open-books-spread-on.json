@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4680d8-cosy-reading-display-ambiance.jpg",
+    "src": "../../assets/library/cozy-bedroom-scene-with-open-books-spread-on.jpg",
     "width": 1200,
     "height": 799
   },
-  "alt": "Cozy bedroom scene with open books spread on the bed, a small potted plant, and a mug, creating a relaxed and inviting reading nook."
+  "alt": "Cozy bedroom scene with open books spread on the bed, a small potted plant, and a mug, creating a relaxed and inviting reading nook.",
+  "locale": "en",
+  "translationKey": "b86ecd26-ff97-4905-b112-6410583840dc"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/16f705-hmrv-silencer.jpg",
+    "src": "../../assets/library/hmrv-silencer.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "hmrv silencer"
+  "alt": "hmrv silencer",
+  "locale": "en",
+  "translationKey": "bfededc3-1297-406b-b702-42b73189f0fb"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1c2207-windmain06.jpg",
+    "src": "../../assets/library/windmain06.jpg",
     "width": 1080,
     "height": 793
   },
-  "alt": "windmain06"
+  "alt": "windmain06",
+  "locale": "en",
+  "translationKey": "a38d5c2e-72a3-480c-afdd-d5d726c986b6"
 }

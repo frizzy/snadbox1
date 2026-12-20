@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/27803d-design-of-shared-spaces-graphic.jpg",
+    "src": "../../assets/library/a-minimalist-graphic-titled-the-design-of-shared.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "A minimalist graphic titled The Design of Shared Spaces, contrasting Hostile Architecture on the left with Human-Centred Architecture on the right."
+  "alt": "A minimalist graphic titled The Design of Shared Spaces, contrasting Hostile Architecture on the left with Human-Centred Architecture on the right.",
+  "locale": "en",
+  "translationKey": "ebfbf8ca-7f72-40d2-9333-b7f523b9394b"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/72ca05-green-plants-wall-screen.jpg",
+    "src": "../../assets/library/moody-living-room-with-fireplace-partially-hidden-by.jpg",
     "width": 1200,
     "height": 800
   },
   "alt": "Moody living room with fireplace partially hidden by lush indoor plants, demonstrating natural screening and layered wall depth.",
-  "link": "https://unsplash.com/@anniespratt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@anniespratt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "1b894057-65a5-4224-8d4b-9eaf7c78bb2a"
 }

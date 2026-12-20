@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/59ba35-living-hero.jpg",
+    "src": "../../assets/library/living-hero.jpg",
     "width": 1454,
     "height": 1091
   },
-  "alt": "Mocha Christmas Inspiration — Natural, Warm & Wonderfully Grounded"
+  "alt": "Mocha Christmas Inspiration — Natural, Warm & Wonderfully Grounded",
+  "locale": "en",
+  "translationKey": "5d3d9221-c62f-441a-8580-801cc83a32b6"
 }

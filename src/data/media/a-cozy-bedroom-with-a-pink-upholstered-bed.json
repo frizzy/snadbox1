@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7d1b18-sumisrender01.jpg",
+    "src": "../../assets/library/a-cozy-bedroom-with-a-pink-upholstered-bed.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "A cozy bedroom with a pink upholstered bed, pillows, a small round wooden side table with magazines, a white wardrobe, a large mirror with a ballerina figurine, and a window with gray curtains showing houses outside."
+  "alt": "A cozy bedroom with a pink upholstered bed, pillows, a small round wooden side table with magazines, a white wardrobe, a large mirror with a ballerina figurine, and a window with gray curtains showing houses outside.",
+  "locale": "en",
+  "translationKey": "e005483f-aafe-4d55-9f16-fe36a33c9755"
 }

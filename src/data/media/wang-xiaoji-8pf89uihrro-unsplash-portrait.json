@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/0c5ba3-wang-xiaoji-8pf89uihrro-unsplash-portrait.jpg",
+    "src": "../../assets/library/wang-xiaoji-8pf89uihrro-unsplash-portrait.jpg",
     "width": 1200,
     "height": 1800
   },
   "alt": "wang xiaoji 8pf89uihrro unsplash portrait",
-  "link": "https://unsplash.com/@wangyingjie987?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@wangyingjie987?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "0bf8f311-4628-44a7-9604-f627a8624bb1"
 }

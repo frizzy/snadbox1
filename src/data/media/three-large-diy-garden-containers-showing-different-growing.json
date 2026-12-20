@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e38368-three-raised-layered-planting-containers.webp",
+    "src": "../../assets/library/three-large-diy-garden-containers-showing-different-growing.webp",
     "width": 1700,
     "height": 1132
   },
-  "alt": "Three large DIY garden containers showing different growing stages, including planted containers and one prepared with a twig base layer"
+  "alt": "Three large DIY garden containers showing different growing stages, including planted containers and one prepared with a twig base layer",
+  "locale": "en",
+  "translationKey": "011d77c8-8e96-404b-946a-03b1e9db6b2c"
 }

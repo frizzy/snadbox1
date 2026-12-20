@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ec0980-concrete-gravel-sands.jpg",
+    "src": "../../assets/library/concrete-gravel-sands.jpg",
     "width": 1080,
     "height": 681
   },
-  "alt": "concrete gravel sands"
+  "alt": "concrete gravel sands",
+  "locale": "en",
+  "translationKey": "1ff4081e-15a4-4e89-9e0d-5f6ceb23f3b7"
 }

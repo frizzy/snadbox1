@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/dbf610-permanent-sleeping-diagram.jpg",
+    "src": "../../assets/library/top-down-diagram-showing-permanent-built-in-studio.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Top-down diagram showing permanent built-in studio bed configurations and space-saving layout options"
+  "alt": "Top-down diagram showing permanent built-in studio bed configurations and space-saving layout options",
+  "locale": "en",
+  "translationKey": "75e5fed4-d8bd-4282-8dda-61a57e673955"
 }

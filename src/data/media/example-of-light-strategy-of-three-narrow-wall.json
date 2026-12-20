@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/ae617c-shadow-effect-lighting-three-narrow-wall-lights.jpg",
+    "src": "../../assets/library/example-of-light-strategy-of-three-narrow-wall.jpg",
     "width": 1000,
     "height": 1500
   },
   "alt": "Example of light strategy of three narrow wall lights that visually warm up cold white organic interior.",
-  "link": "https://unsplash.com/@knowbody?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@knowbody?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "0008836f-302d-4329-a807-1d531d81c3a5"
 }

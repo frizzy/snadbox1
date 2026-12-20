@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f20c29-materials-checklist-graphic.jpg",
+    "src": "../../assets/library/checklist-graphic-highlighting-key-eco-home-material-considerations.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Checklist graphic highlighting key eco-home material considerations: local sourcing, breathability, and long-term durability."
+  "alt": "Checklist graphic highlighting key eco-home material considerations: local sourcing, breathability, and long-term durability.",
+  "locale": "en",
+  "translationKey": "f439d9bf-8f3f-45c3-959e-e8f15bf34dbf"
 }

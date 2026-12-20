@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ea5858-counters.jpg",
+    "src": "../../assets/library/counters.jpg",
     "width": 1101,
     "height": 1500
   },
-  "alt": "counters"
+  "alt": "counters",
+  "locale": "en",
+  "translationKey": "75be40e8-7f96-43d2-9ceb-a7789fae6cba"
 }

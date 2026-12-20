@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/53bec4-vast-open-plan-living-room-large-windows.jpg",
+    "src": "../../assets/library/a-large-open-plan-living-room-with-wood.jpg",
     "width": 1300,
     "height": 866
   },
   "alt": "A large open-plan living room with wood cladding, a fireplace, and vast floor-to-ceiling windows, illustrating how unshielded glass can cause stress after dusk.",
-  "link": "https://unsplash.com/@jack_prew?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@jack_prew?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "c3ad6e7f-50f7-4c46-b2d6-4d07b2975dcf"
 }

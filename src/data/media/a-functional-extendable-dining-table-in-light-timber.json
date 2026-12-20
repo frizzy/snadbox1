@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/033465-extendable-dining-table-for-six-people.jpg",
+    "src": "../../assets/library/a-functional-extendable-dining-table-in-light-timber.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "A functional extendable dining table in light timber, partially covered with a draped linen tablecloth.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "b7105184-577b-47c4-93a4-b8006a50d448"
 }

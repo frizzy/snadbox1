@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/a696c8-natural-ventilation-corner-window-sink.jpg",
+    "src": "../../assets/library/corner-kitchen-sink-under-window-with-running-water.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Corner kitchen sink under window with running water and natural ventilation.",
-  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "d42d4f7b-1c30-4151-b418-a7c77f1ce1eb"
 }

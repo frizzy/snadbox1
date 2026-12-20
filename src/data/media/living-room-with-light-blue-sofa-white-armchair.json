@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/78adb9-traditionallivingroom.jpg",
+    "src": "../../assets/library/living-room-with-light-blue-sofa-white-armchair.jpg",
     "width": 960,
     "height": 720
   },
-  "alt": "Living room with light blue sofa, white armchair, wooden coffee table with teapot and cups, large windows with blue curtains, patterned rug, and indoor plants."
+  "alt": "Living room with light blue sofa, white armchair, wooden coffee table with teapot and cups, large windows with blue curtains, patterned rug, and indoor plants.",
+  "locale": "en",
+  "translationKey": "467bf75b-4813-4488-a8a3-7a71b7f666aa"
 }

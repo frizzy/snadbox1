@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/2d0af9-blocked-roof-gutters-autumn-leaves.jpg",
+    "src": "../../assets/library/atmospheric-autumn-scene-of-residential-metal-roof-gutters.jpg",
     "width": 1380,
     "height": 919
   },
   "alt": "• Atmospheric autumn scene of residential metal roof gutters blocked and filled with fallen brown leaves.",
-  "link": "https://unsplash.com/@jonmsailer?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@jonmsailer?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "393de09c-81a7-4511-8613-9b152e868008"
 }

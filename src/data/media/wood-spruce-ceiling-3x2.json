@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9d9f63-wood-spruce-ceiling-3x2.jpg",
+    "src": "../../assets/library/wood-spruce-ceiling-3x2.jpg",
     "width": 978,
     "height": 652
   },
-  "alt": "wood spruce ceiling 3x2"
+  "alt": "wood spruce ceiling 3x2",
+  "locale": "en",
+  "translationKey": "dba258ee-7cac-4b58-9f22-a8a00b23ae7b"
 }

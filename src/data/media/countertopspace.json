@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f1f1c7-countertopspace.jpg",
+    "src": "../../assets/library/countertopspace.jpg",
     "width": 1074,
     "height": 722
   },
-  "alt": "countertopspace"
+  "alt": "countertopspace",
+  "locale": "en",
+  "translationKey": "e62b2a00-89b6-4f79-8eea-d829b9429e9f"
 }

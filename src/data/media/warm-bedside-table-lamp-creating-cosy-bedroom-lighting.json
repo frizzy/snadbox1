@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/69b90a-andy-bob-gem15xqae4-unsplash.jpg",
+    "src": "../../assets/library/warm-bedside-table-lamp-creating-cosy-bedroom-lighting.jpg",
     "width": 2500,
     "height": 1407
   },
   "alt": "Warm bedside table lamp creating cosy bedroom lighting atmosphere",
-  "link": "https://unsplash.com/@hioozlight?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@hioozlight?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "2c995e7b-83d1-466c-a12e-026c51f8d7da"
 }

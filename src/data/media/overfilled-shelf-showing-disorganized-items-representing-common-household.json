@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cea672-hero-declutter.jpg",
+    "src": "../../assets/library/overfilled-shelf-showing-disorganized-items-representing-common-household.jpg",
     "width": 1432,
     "height": 954
   },
-  "alt": "Overfilled shelf showing disorganized items, representing common household clutter before decluttering."
+  "alt": "Overfilled shelf showing disorganized items, representing common household clutter before decluttering.",
+  "locale": "en",
+  "translationKey": "adc54727-9c0b-4653-9e57-d4c7f354370c"
 }

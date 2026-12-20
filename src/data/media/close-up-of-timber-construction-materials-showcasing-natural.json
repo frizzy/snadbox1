@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/7ec476-unsplash-image-6j3lafti8wg.jpg",
+    "src": "../../assets/library/close-up-of-timber-construction-materials-showcasing-natural.jpg",
     "width": 2500,
     "height": 1667
   },
   "alt": "Close-up of timber construction materials, showcasing natural wood textures for sustainable building.",
-  "link": "https://unsplash.com/@georgeiermann"
+  "link": "https://unsplash.com/@georgeiermann",
+  "locale": "en",
+  "translationKey": "46cf0c43-d4c9-4ebe-8e85-3d18742d079b"
 }

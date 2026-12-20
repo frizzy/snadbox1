@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/4058fc-classic-farmhouse-wood-dining-table.jpg",
+    "src": "../../assets/library/classic-farmhouse-dining-table-made-of-solid-wood.jpg",
     "width": 1801,
     "height": 1200
   },
   "alt": "Classic farmhouse dining table made of solid wood, styled with rustic details for a timeless country look",
-  "link": "https://unsplash.com/@alextyson195?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@alextyson195?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "a522236b-52fc-42fe-b72e-ec0838138362"
 }

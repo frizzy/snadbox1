@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/74e357-infographic-of-plant-placement.jpg",
+    "src": "../../assets/library/infographic-showing-best-indoor-plant-placement-near-windows.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing best indoor plant placement near windows, shelves, and furniture for optimal light and air purification."
+  "alt": "Infographic showing best indoor plant placement near windows, shelves, and furniture for optimal light and air purification.",
+  "locale": "en",
+  "translationKey": "656a795a-0a28-48bd-9298-e0d3a9a730b6"
 }

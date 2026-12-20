@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5f6034-oiling-of-wooden-counter-tops.png",
+    "src": "../../assets/library/how-to-oil-wooden-counter-tops.png",
     "width": 800,
     "height": 2000
   },
-  "alt": "How to oil wooden counter tops"
+  "alt": "How to oil wooden counter tops",
+  "locale": "en",
+  "translationKey": "a5841521-88b8-4019-96c2-c123fedf0830"
 }

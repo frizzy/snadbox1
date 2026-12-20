@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/949c96-clay-banks-hajdk-ouckg-unsplash.jpg",
+    "src": "../../assets/library/clay-banks-hajdk-ouckg-unsplash.jpg",
     "width": 1950,
     "height": 1300
   },
   "alt": "clay banks hajdk ouckg unsplash",
-  "link": "https://unsplash.com/@claybanks?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@claybanks?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "1cfc8d2c-7e46-48e9-93a6-cb047780f063"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b599df-apple-tree.jpg",
+    "src": "../../assets/library/close-up-of-a-crisp-organic-apple-ripening.jpg",
     "width": 939,
     "height": 1300
   },
-  "alt": "Close-up of a crisp organic apple ripening on a sun-drenched tree branch, embodying rural charm and sustainable home food production"
+  "alt": "Close-up of a crisp organic apple ripening on a sun-drenched tree branch, embodying rural charm and sustainable home food production",
+  "locale": "en",
+  "translationKey": "02aae374-72a3-461f-9654-4f6e57124c3b"
 }

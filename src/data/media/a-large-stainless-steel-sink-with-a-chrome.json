@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cb821d-utility-sink-and-tap.jpg",
+    "src": "../../assets/library/a-large-stainless-steel-sink-with-a-chrome.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "A large stainless steel sink with a chrome tap, sponge, and draining area, highlighting practical utility room essentials for heavy-duty household tasks."
+  "alt": "A large stainless steel sink with a chrome tap, sponge, and draining area, highlighting practical utility room essentials for heavy-duty household tasks.",
+  "locale": "en",
+  "translationKey": "6b97c265-7459-4301-8142-872f0841d163"
 }

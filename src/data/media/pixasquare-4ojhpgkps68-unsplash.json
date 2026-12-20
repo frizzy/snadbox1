@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/5dcb9f-pixasquare-4ojhpgkps68-unsplash.jpg",
+    "src": "../../assets/library/pixasquare-4ojhpgkps68-unsplash.jpg",
     "width": 2500,
     "height": 1989
   },
   "alt": "pixasquare 4ojhpgkps68 unsplash",
-  "link": "https://unsplash.com/photos/white-concrete-house-near-green-tree-during-daytime-4ojhpgKpS68"
+  "link": "https://unsplash.com/photos/white-concrete-house-near-green-tree-during-daytime-4ojhpgKpS68",
+  "locale": "en",
+  "translationKey": "d46752a2-53b6-406b-93f0-92c4544c6382"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5a53d2-utility-lit-worktop.jpg",
+    "src": "../../assets/library/front-on-view-of-a-utility-room-countertop.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "Front-on view of a utility room countertop with a large stainless steel sink, under-cabinet spotlights, a white wall shelf holding three small woven baskets, and gold pineapple wallpaper."
+  "alt": "Front-on view of a utility room countertop with a large stainless steel sink, under-cabinet spotlights, a white wall shelf holding three small woven baskets, and gold pineapple wallpaper.",
+  "locale": "en",
+  "translationKey": "8bb69c5d-ca9d-4295-aa18-9c29e6c3e3fb"
 }

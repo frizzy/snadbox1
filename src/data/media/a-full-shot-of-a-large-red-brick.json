@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/f272bb-traditional-red-brick-masonry-heater-living-room.jpg",
+    "src": "../../assets/library/a-full-shot-of-a-large-red-brick.jpg",
     "width": 1300,
     "height": 866
   },
   "alt": "A full shot of a large red brick masonry oven stove built into a cozy living room corner next to a floor lamp and a houseplant.",
-  "link": "https://unsplash.com/@fromitaly?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@fromitaly?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "f226e557-2fc6-40db-8bd5-daf96d4fc608"
 }

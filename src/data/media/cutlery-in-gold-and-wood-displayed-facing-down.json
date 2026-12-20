@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/976b7a-cooking-lifestyle-cutltery-showcase.jpg",
+    "src": "../../assets/library/cutlery-in-gold-and-wood-displayed-facing-down.jpg",
     "width": 1077,
     "height": 718
   },
-  "alt": "Cutlery in gold and wood displayed facing down on a natural table cloth surrounded by herbs and spices for perfect cooking lifestyle."
+  "alt": "Cutlery in gold and wood displayed facing down on a natural table cloth surrounded by herbs and spices for perfect cooking lifestyle.",
+  "locale": "en",
+  "translationKey": "e3820e1f-fccc-4fd0-8692-26876bf22fec"
 }

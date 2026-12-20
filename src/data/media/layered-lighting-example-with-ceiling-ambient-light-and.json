@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/643cfa-image-asset.jpg",
+    "src": "../../assets/library/layered-lighting-example-with-ceiling-ambient-light-and.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Layered lighting example with ceiling ambient light and task lighting in a home interior"
+  "alt": "Layered lighting example with ceiling ambient light and task lighting in a home interior",
+  "locale": "en",
+  "translationKey": "6531c77d-3a80-41eb-857f-2c14fddd5a21"
 }

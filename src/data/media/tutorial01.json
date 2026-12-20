@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8000b9-tutorial01.jpg",
+    "src": "../../assets/library/tutorial01.jpg",
     "width": 1300,
     "height": 920
   },
-  "alt": "tutorial01"
+  "alt": "tutorial01",
+  "locale": "en",
+  "translationKey": "d110d5c7-057b-441c-ba45-e494ff027735"
 }

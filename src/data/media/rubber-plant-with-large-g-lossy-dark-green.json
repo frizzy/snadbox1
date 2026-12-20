@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/68af9e-rubber-plant-canva.jpg",
+    "src": "../../assets/library/rubber-plant-with-large-g-lossy-dark-green.jpg",
     "width": 1800,
     "height": 1200
   },
   "alt": "Rubber Plant with large g lossy dark green leaves standing on the floor in a modern living room.",
-  "link": "https://unsplash.com/@denleyphotography?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@denleyphotography?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "2cb20d2f-941f-4b2b-99d7-d2aa52ea2795"
 }

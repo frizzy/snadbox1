@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8e1188-two-pink-paintings.jpg",
+    "src": "../../assets/library/two-pink-paintings.jpg",
     "width": 1726,
     "height": 1300
   },
-  "alt": "How to Frame Your Kids' Art — And Why You Should Do It Too"
+  "alt": "How to Frame Your Kids' Art — And Why You Should Do It Too",
+  "locale": "en",
+  "translationKey": "0b248fe6-9586-464b-9a00-cbb00d50226e"
 }

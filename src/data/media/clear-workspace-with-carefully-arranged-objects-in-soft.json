@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e26143-neat-desktop.jpg",
+    "src": "../../assets/library/clear-workspace-with-carefully-arranged-objects-in-soft.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Clear workspace with carefully arranged objects in soft, muted tones for a peaceful feel."
+  "alt": "Clear workspace with carefully arranged objects in soft, muted tones for a peaceful feel.",
+  "locale": "en",
+  "translationKey": "a6905dbb-a273-4c46-b75d-91a08f216994"
 }

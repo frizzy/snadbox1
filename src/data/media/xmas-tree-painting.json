@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/62834c-xmas-tree-painting.jpg",
+    "src": "../../assets/library/xmas-tree-painting.jpg",
     "width": 1595,
     "height": 1200
   },
-  "alt": "xmas tree painting"
+  "alt": "xmas tree painting",
+  "locale": "en",
+  "translationKey": "1633d037-1543-49f3-899d-06e230f72821"
 }

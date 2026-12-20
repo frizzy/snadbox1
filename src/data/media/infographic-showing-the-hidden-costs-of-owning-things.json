@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/374c7a-hidden-costs-of-things.jpg",
+    "src": "../../assets/library/infographic-showing-the-hidden-costs-of-owning-things.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing the hidden costs of owning things: storage, maintenance, cleaning, repairs, and mental load."
+  "alt": "Infographic showing the hidden costs of owning things: storage, maintenance, cleaning, repairs, and mental load.",
+  "locale": "en",
+  "translationKey": "523d6881-7f2f-4cb3-9369-bda7cab2a605"
 }

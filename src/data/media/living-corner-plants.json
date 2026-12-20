@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a4e78c-living-corner-plants.jpg",
+    "src": "../../assets/library/living-corner-plants.jpg",
     "width": 904,
     "height": 1200
   },
-  "alt": "living corner plants"
+  "alt": "living corner plants",
+  "locale": "en",
+  "translationKey": "8a49217d-4df5-4029-ac59-7998fb274a63"
 }

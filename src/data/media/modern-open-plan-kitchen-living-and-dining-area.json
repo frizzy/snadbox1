@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/ccba5f-open-plan-kitchen-living-dining-zones.webp",
+    "src": "../../assets/library/modern-open-plan-kitchen-living-and-dining-area.webp",
     "width": 1800,
     "height": 1200
   },
   "alt": "Modern open-plan kitchen, living and dining area with clearly defined zones created through furniture placement, rugs, colour and lighting.",
-  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "f21f90d3-3e2b-41ed-9a52-625dde6f28e6"
 }

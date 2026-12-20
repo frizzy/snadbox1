@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2e76ff-level-loop-pile-wool-carpet.jpg",
+    "src": "../../assets/library/macro-photography-of-a-level-loop-wool-carpet.jpg",
     "width": 800,
     "height": 533
   },
-  "alt": "Macro photography of a level loop wool carpet weave, showing the architectural detail and porous structure of natural sustainable flooring."
+  "alt": "Macro photography of a level loop wool carpet weave, showing the architectural detail and porous structure of natural sustainable flooring.",
+  "locale": "en",
+  "translationKey": "3cca5170-7396-42fb-b283-a6ed912c0e8f"
 }

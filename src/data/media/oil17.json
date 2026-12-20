@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/56c8da-oil17.jpg",
+    "src": "../../assets/library/oil17.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "oil17"
+  "alt": "oil17",
+  "locale": "en",
+  "translationKey": "f726b908-6c49-4d20-9dcc-10464c7606a0"
 }

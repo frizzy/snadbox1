@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/727067-white-studio-bed-hero.jpg",
+    "src": "../../assets/library/calm-white-studio-with-natural-wood-bed-styled.jpg",
     "width": 1500,
     "height": 999
   },
-  "alt": "Calm white studio with natural wood bed styled as sofa in soft minimal interior"
+  "alt": "Calm white studio with natural wood bed styled as sofa in soft minimal interior",
+  "locale": "en",
+  "translationKey": "04eb83c3-f958-4318-98a7-dc4b4dbe3b30"
 }

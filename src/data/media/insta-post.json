@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7bdf0b-insta-post.jpg",
+    "src": "../../assets/library/insta-post.jpg",
     "width": 1076,
     "height": 728
   },
-  "alt": "insta post"
+  "alt": "insta post",
+  "locale": "en",
+  "translationKey": "036b6669-fbaf-4a3c-b1f3-30309c2ec41e"
 }

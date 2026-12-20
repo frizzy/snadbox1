@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/30019f-clean-air-supports-body-graphic.jpg",
+    "src": "../../assets/library/infographic-showing-how-fresh-oxygen-rich-air-supports.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing how fresh oxygen-rich air supports brain function, breathing, heart health, mood, and sleep"
+  "alt": "Infographic showing how fresh oxygen-rich air supports brain function, breathing, heart health, mood, and sleep",
+  "locale": "en",
+  "translationKey": "5dbe213c-487c-4bfe-b0c5-e06cdf9e7977"
 }

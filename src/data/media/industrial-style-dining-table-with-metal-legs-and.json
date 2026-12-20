@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/c0e416-industrial-loft-metal-wood-dining-table.jpg",
+    "src": "../../assets/library/industrial-style-dining-table-with-metal-legs-and.jpg",
     "width": 1800,
     "height": 1200
   },
   "alt": "Industrial-style dining table with metal legs and reclaimed wood top, styled for a loft-inspired space.",
-  "link": "https://unsplash.com/@lisaanna195?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@lisaanna195?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "d06feafb-75f7-4294-b40b-542b27b0dafb"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e7c1af-christmas-living-room-corner.png",
+    "src": "../../assets/library/christmas-decorated-living-room-corner-with-plants-in.png",
     "width": 2500,
     "height": 1666
   },
-  "alt": "Christmas-decorated living room corner with plants in background and Merry Christmas sign"
+  "alt": "Christmas-decorated living room corner with plants in background and Merry Christmas sign",
+  "locale": "en",
+  "translationKey": "2d36341f-98ff-4621-b9db-b49e0dcb0ddf"
 }

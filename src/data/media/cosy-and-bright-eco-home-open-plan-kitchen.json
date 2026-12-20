@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cb4177-our-kitchen-living.jpg",
+    "src": "../../assets/library/cosy-and-bright-eco-home-open-plan-kitchen.jpg",
     "width": 1500,
     "height": 1000
   },
-  "alt": "Cosy and bright eco-home open plan kitchen and living full of natural materials like clay plaster and wooden ceiling."
+  "alt": "Cosy and bright eco-home open plan kitchen and living full of natural materials like clay plaster and wooden ceiling.",
+  "locale": "en",
+  "translationKey": "c3897c1b-5c58-4ec8-9e08-fab5065cf95b"
 }

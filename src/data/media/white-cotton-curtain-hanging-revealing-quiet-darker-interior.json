@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/07c623-curtain-cosy-room-background.jpg",
+    "src": "../../assets/library/white-cotton-curtain-hanging-revealing-quiet-darker-interior.jpg",
     "width": 1700,
     "height": 1133
   },
-  "alt": "White cotton curtain hanging revealing quiet darker interior behind."
+  "alt": "White cotton curtain hanging revealing quiet darker interior behind.",
+  "locale": "en",
+  "translationKey": "58521b0b-8d77-4f65-bcd1-1327b387209b"
 }

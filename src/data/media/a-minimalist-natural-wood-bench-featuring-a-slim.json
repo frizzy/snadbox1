@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/03dc81-storage-bench-with-blanket-hero-3x2.jpg",
+    "src": "../../assets/library/a-minimalist-natural-wood-bench-featuring-a-slim.jpg",
     "width": 1799,
     "height": 1200
   },
-  "alt": "A minimalist natural wood bench featuring a slim profile and a soft, white seat cushion."
+  "alt": "A minimalist natural wood bench featuring a slim profile and a soft, white seat cushion.",
+  "locale": "en",
+  "translationKey": "d7f7fa3b-e2bc-46d6-88a6-88fe4e805c01"
 }

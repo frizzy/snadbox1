@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a0a86c-music.jpg",
+    "src": "../../assets/library/music.jpg",
     "width": 1073,
     "height": 922
   },
-  "alt": "music"
+  "alt": "music",
+  "locale": "en",
+  "translationKey": "ecfa1b94-6d17-4484-9c25-4135e1adacaf"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ee10c7-peach-blooms-in-vase.jpg",
+    "src": "../../assets/library/peach-blossoms-in-a-ceramic-vase-delicate-pink.jpg",
     "width": 1235,
     "height": 823
   },
-  "alt": "Peach blossoms in a ceramic vase — delicate pink flowers bringing spring indoors."
+  "alt": "Peach blossoms in a ceramic vase — delicate pink flowers bringing spring indoors.",
+  "locale": "en",
+  "translationKey": "8d3b19d2-90fe-437c-a177-1969e98cb637"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a59e7a-lavenders-in-the-sun.webp",
+    "src": "../../assets/library/lavenders-in-the-sun.webp",
     "width": 1250,
     "height": 833
   },
-  "alt": "lavenders in the sun"
+  "alt": "lavenders in the sun",
+  "locale": "en",
+  "translationKey": "af83116a-5d1c-41f4-8490-51f438a33098"
 }

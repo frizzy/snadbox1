@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d4df83-functional-layout-interior-graphic.jpg",
+    "src": "../../assets/library/infographic-showing-tips-for-a-functional-home-layout.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing tips for a functional home layout: clear walkways, zoned spaces, balance of open and cosy areas, multi-functional furniture, and practical furniture arrangement ideas."
+  "alt": "Infographic showing tips for a functional home layout: clear walkways, zoned spaces, balance of open and cosy areas, multi-functional furniture, and practical furniture arrangement ideas.",
+  "locale": "en",
+  "translationKey": "66094abd-da27-47b3-8e18-f2994890ab17"
 }

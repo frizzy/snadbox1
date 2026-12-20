@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/26df2d-cosyhome.jpg",
+    "src": "../../assets/library/a-tubby-cat-lying-down-on-a-white.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "A tubby cat lying down on a white armchair in a corner of a cosy living room with a brown leather sofa, green curtain and decor as well as lovely ceramic table lamp"
+  "alt": "A tubby cat lying down on a white armchair in a corner of a cosy living room with a brown leather sofa, green curtain and decor as well as lovely ceramic table lamp",
+  "locale": "en",
+  "translationKey": "3e802b5e-2e02-4b2f-ab5f-457d624de57b"
 }

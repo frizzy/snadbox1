@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8f936a-persian-catmint.webp",
+    "src": "../../assets/library/persian-catmint.webp",
     "width": 667,
     "height": 1000
   },
-  "alt": "Persian catmint"
+  "alt": "Persian catmint",
+  "locale": "en",
+  "translationKey": "b4886db1-0500-48c2-960a-3402d080aead"
 }

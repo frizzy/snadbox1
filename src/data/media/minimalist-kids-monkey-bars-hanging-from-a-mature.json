@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1087f4-monkey-bars.jpg",
+    "src": "../../assets/library/minimalist-kids-monkey-bars-hanging-from-a-mature.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "Minimalist kids monkey bars hanging from a mature tree branch over lush green grass, showcasing a family-friendly holistic backyard design."
+  "alt": "Minimalist kids monkey bars hanging from a mature tree branch over lush green grass, showcasing a family-friendly holistic backyard design.",
+  "locale": "en",
+  "translationKey": "45cac3dd-b57d-4bca-a951-705571b52dca"
 }

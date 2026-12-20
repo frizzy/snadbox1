@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/995e60-utility-room-open-door.jpg",
+    "src": "../../assets/library/a-glimpse-into-a-practical-utility-room-layout.jpg",
     "width": 1400,
     "height": 932
   },
-  "alt": "A glimpse into a practical utility room layout through open pine doors, showing a stainless steel sink, washing machine, and a gold pineapple wallpaper splashback."
+  "alt": "A glimpse into a practical utility room layout through open pine doors, showing a stainless steel sink, washing machine, and a gold pineapple wallpaper splashback.",
+  "locale": "en",
+  "translationKey": "da2df1d9-7c49-497b-a6e3-762aeea66c98"
 }

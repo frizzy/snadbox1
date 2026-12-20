@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/571f08-mechanical-ventilation-duct-opening.jpg",
+    "src": "../../assets/library/a-wall-opening-of-a-mechanical-ventilation-duct.jpg",
     "width": 1400,
     "height": 2098
   },
   "alt": "A wall opening of a mechanical ventilation duct for incoming fresh air.",
-  "link": "https://unsplash.com/@merittthomas?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@merittthomas?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "4004b9b8-f8ec-42d3-841f-fbf312683b7b"
 }

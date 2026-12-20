@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e82d3a-sound-comfrot-at-home.jpg",
+    "src": "../../assets/library/woman-lying-down-on-the-sofa-listening-to.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Woman lying down on the sofa listening to headphones and above her head a collage of sound waves representing sound comfort at home."
+  "alt": "Woman lying down on the sofa listening to headphones and above her head a collage of sound waves representing sound comfort at home.",
+  "locale": "en",
+  "translationKey": "93d85916-bcb9-47b0-b130-30617d3f5413"
 }

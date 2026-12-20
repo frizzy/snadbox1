@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/867818-xmas-guide-hero.jpg",
+    "src": "../../assets/library/christmas-tree-decorated-in-soft-white-natural-greenery.jpg",
     "width": 1117,
     "height": 783
   },
-  "alt": "Christmas tree decorated in soft white, natural greenery, and minimalist ornaments in a cozy living room with neutral tones"
+  "alt": "Christmas tree decorated in soft white, natural greenery, and minimalist ornaments in a cozy living room with neutral tones",
+  "locale": "en",
+  "translationKey": "d1e6bae6-683f-4082-8369-0b0a903fe525"
 }

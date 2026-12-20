@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c81004-daily-life-book-holistic-interior.jpg",
+    "src": "../../assets/library/morning-coffee-with-book-and-pastry-portraying-that.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Morning coffee with book and pastry portraying that interiors are made for living."
+  "alt": "Morning coffee with book and pastry portraying that interiors are made for living.",
+  "locale": "en",
+  "translationKey": "a90ec0bf-5198-400e-8655-28154f5a4e2f"
 }

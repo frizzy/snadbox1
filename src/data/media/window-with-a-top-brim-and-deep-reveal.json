@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0ed10a-window-brim-deep-sill-render.webp",
+    "src": "../../assets/library/window-with-a-top-brim-and-deep-reveal.webp",
     "width": 1519,
     "height": 1013
   },
-  "alt": "Window with a top brim and deep reveal"
+  "alt": "Window with a top brim and deep reveal",
+  "locale": "en",
+  "translationKey": "9c138f44-469d-46f1-8b00-14fdcc28093a"
 }

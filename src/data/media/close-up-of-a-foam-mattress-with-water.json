@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/776fba-airy-droplets-on-mattress.jpg",
+    "src": "../../assets/library/close-up-of-a-foam-mattress-with-water.jpg",
     "width": 1600,
     "height": 1066
   },
   "alt": "Close-up of a foam mattress with water droplet highlighting breathability and air-wicking properties of natural materials.",
-  "link": "https://unsplash.com/@dkoi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@dkoi?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "8254ffcf-1263-4431-af72-e2a63914cf1b"
 }

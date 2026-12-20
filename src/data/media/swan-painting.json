@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d5eddf-swan-painting.jpg",
+    "src": "../../assets/library/swan-painting.jpg",
     "width": 1594,
     "height": 1200
   },
-  "alt": "swan painting"
+  "alt": "swan painting",
+  "locale": "en",
+  "translationKey": "e7c7a352-7591-4e7f-aec1-3b101ef4d259"
 }

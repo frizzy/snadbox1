@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a6ddd0-elephant.jpg",
+    "src": "../../assets/library/elephant-corkscrew.jpg",
     "width": 1300,
     "height": 881
   },
-  "alt": "Elephant corkscrew"
+  "alt": "Elephant corkscrew",
+  "locale": "en",
+  "translationKey": "c07384b2-af64-40b6-81ac-80d37c3f7381"
 }

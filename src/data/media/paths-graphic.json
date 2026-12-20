@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/56ca85-paths-graphic.jpg",
+    "src": "../../assets/library/paths-graphic.jpg",
     "width": 1078,
     "height": 726
   },
-  "alt": "paths graphic"
+  "alt": "paths graphic",
+  "locale": "en",
+  "translationKey": "6a38a9e6-e537-406b-a021-6cd5c07b4161"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9c219a-utensils.jpg",
+    "src": "../../assets/library/utensils.jpg",
     "width": 1500,
     "height": 1124
   },
-  "alt": "utensils"
+  "alt": "utensils",
+  "locale": "en",
+  "translationKey": "9f375ec3-e6ad-4cbb-8ecb-8a22916ba5d7"
 }

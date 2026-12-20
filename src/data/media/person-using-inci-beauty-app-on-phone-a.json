@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/519bcf-inci-app.jpg",
+    "src": "../../assets/library/person-using-inci-beauty-app-on-phone-a.jpg",
     "width": 1057,
     "height": 714
   },
-  "alt": "Person using INCI Beauty app on phone — a helpful tool to check ingredients and avoid harmful chemicals in cosmetics"
+  "alt": "Person using INCI Beauty app on phone — a helpful tool to check ingredients and avoid harmful chemicals in cosmetics",
+  "locale": "en",
+  "translationKey": "7fb5d591-2e93-49ca-a2a7-cc2b089a3a56"
 }

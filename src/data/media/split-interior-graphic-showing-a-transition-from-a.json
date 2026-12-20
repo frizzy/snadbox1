@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1d024f-static-to-living-interior-graphic.jpg",
+    "src": "../../assets/library/split-interior-graphic-showing-a-transition-from-a.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Split interior graphic showing a transition from a static, shadowed space to a light-filled biophilic home with natural light, greenery, and warm tones."
+  "alt": "Split interior graphic showing a transition from a static, shadowed space to a light-filled biophilic home with natural light, greenery, and warm tones.",
+  "locale": "en",
+  "translationKey": "f7734758-aa52-4c2a-bb10-9592e36e7e50"
 }

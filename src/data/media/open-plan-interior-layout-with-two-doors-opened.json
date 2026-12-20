@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/2e9a73-walk-through-rooms-loop-in-layout.jpg",
+    "src": "../../assets/library/open-plan-interior-layout-with-two-doors-opened.jpg",
     "width": 1600,
     "height": 1066
   },
   "alt": "Open-plan interior layout with two doors opened in opposite directions, illustrating a walk-through room circulation loop between adjoining spaces.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "bb524fda-1aae-400d-bbda-aa33be4f25b4"
 }

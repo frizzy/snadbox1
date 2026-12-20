@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/46048c-image-asset.jpg",
+    "src": "../../assets/library/image-asset-2.jpg",
     "width": 1382,
     "height": 922
   },
   "alt": "image asset",
-  "link": "https://unsplash.com/@zacgudakov"
+  "link": "https://unsplash.com/@zacgudakov",
+  "locale": "en",
+  "translationKey": "4c960bd5-6d65-4efe-95c9-03395c929205"
 }

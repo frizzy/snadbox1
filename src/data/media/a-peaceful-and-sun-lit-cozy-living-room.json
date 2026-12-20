@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/23a9b6-plant-serene-living-corner.jpg",
+    "src": "../../assets/library/a-peaceful-and-sun-lit-cozy-living-room.jpg",
     "width": 1450,
     "height": 966
   },
-  "alt": "A peaceful and sun-lit cozy living room corner styled with a large green plant, candles, and rich tactile decor textures."
+  "alt": "A peaceful and sun-lit cozy living room corner styled with a large green plant, candles, and rich tactile decor textures.",
+  "locale": "en",
+  "translationKey": "4acb9454-61a5-424c-a19a-68a6d481b6d6"
 }

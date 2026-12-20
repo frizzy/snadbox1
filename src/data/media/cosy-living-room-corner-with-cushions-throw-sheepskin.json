@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/00b922-new-sofa-covers.jpg",
+    "src": "../../assets/library/cosy-living-room-corner-with-cushions-throw-sheepskin.jpg",
     "width": 1400,
     "height": 933
   },
-  "alt": "Cosy living room corner with cushions, throw, sheepskin, vase, and seasonal decor"
+  "alt": "Cosy living room corner with cushions, throw, sheepskin, vase, and seasonal decor",
+  "locale": "en",
+  "translationKey": "bf0c4504-df1c-4277-8e87-1c2b58df8af7"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a494a1-felixble-sleeping-diagram.jpg",
+    "src": "../../assets/library/diagram-illustrating-flexible-furniture-transformations-including-sofa-bed.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Diagram illustrating flexible furniture transformations including sofa bed, futon, and bunk bed arrangements"
+  "alt": "Diagram illustrating flexible furniture transformations including sofa bed, futon, and bunk bed arrangements",
+  "locale": "en",
+  "translationKey": "5a41bacf-2914-456b-a500-541117103c6c"
 }

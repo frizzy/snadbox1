@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b40728-movement-through-our-home-diagram.jpg",
+    "src": "../../assets/library/floor-plan-of-a-real-home-layout-showing.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Floor plan of a real home layout showing room arrangement with circulation flow overlaid, illustrating how movement connects kitchen, living space, bedroom, and entry in everyday use"
+  "alt": "Floor plan of a real home layout showing room arrangement with circulation flow overlaid, illustrating how movement connects kitchen, living space, bedroom, and entry in everyday use",
+  "locale": "en",
+  "translationKey": "6171bb26-ca43-4b27-a760-17c84cbfbebd"
 }

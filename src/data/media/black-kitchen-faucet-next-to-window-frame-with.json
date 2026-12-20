@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/ebbff4-matt-black-kitchen-tap-under-window.jpg",
+    "src": "../../assets/library/black-kitchen-faucet-next-to-window-frame-with.jpg",
     "width": 1350,
     "height": 2025
   },
   "alt": "Black kitchen faucet next to window frame with warm wood cabinetry.",
-  "link": "https://unsplash.com/@inkyhills?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@inkyhills?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "02ebcb5a-5c2e-44e6-b7dc-ecd672dab47d"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0e96af-infographic-benefits-of-plants.jpg",
+    "src": "../../assets/library/infographic-showing-the-main-benefits-of-indoor-plants.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing the main benefits of indoor plants, including air purification, improved humidity, mood boost, and interior appeal."
+  "alt": "Infographic showing the main benefits of indoor plants, including air purification, improved humidity, mood boost, and interior appeal.",
+  "locale": "en",
+  "translationKey": "b5686050-f1d1-4f52-b56a-6668e1a76ffd"
 }

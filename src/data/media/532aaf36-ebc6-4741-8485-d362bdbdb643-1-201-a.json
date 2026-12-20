@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/71ece7-532aaf36-ebc6-4741-8485-d362bdbdb643-1-201-a.jpg",
+    "src": "../../assets/library/532aaf36-ebc6-4741-8485-d362bdbdb643-1-201-a.jpg",
     "width": 2500,
     "height": 1882
   },
-  "alt": "532aaf36 ebc6 4741 8485 d362bdbdb643 1 201 a"
+  "alt": "532aaf36 ebc6 4741 8485 d362bdbdb643 1 201 a",
+  "locale": "en",
+  "translationKey": "57a57ea6-e5bf-42de-a323-1df9becf7d75"
 }

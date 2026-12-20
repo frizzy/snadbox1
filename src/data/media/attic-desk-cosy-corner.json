@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1b2865-attic-desk-cosy-corner.jpg",
+    "src": "../../assets/library/attic-desk-cosy-corner.jpg",
     "width": 1778,
     "height": 1000
   },
-  "alt": "attic desk cosy corner"
+  "alt": "attic desk cosy corner",
+  "locale": "en",
+  "translationKey": "ee7501d3-f0cc-4057-83ac-59a15dd390df"
 }

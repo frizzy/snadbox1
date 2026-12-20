@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ddb030-badmintonlarge.jpg",
+    "src": "../../assets/library/minimalist-wooden-badminton-rackets-lying-on-fresh-green.jpg",
     "width": 819,
     "height": 546
   },
-  "alt": "Minimalist wooden badminton rackets lying on fresh green grass, highlighting active family lifestyle and mindful outdoor recreation in a large backyard"
+  "alt": "Minimalist wooden badminton rackets lying on fresh green grass, highlighting active family lifestyle and mindful outdoor recreation in a large backyard",
+  "locale": "en",
+  "translationKey": "23845da2-a105-4d77-b7c6-70a120ec4e1e"
 }

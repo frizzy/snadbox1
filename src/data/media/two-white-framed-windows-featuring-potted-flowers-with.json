@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/22efe9-greatwidnows.jpg",
+    "src": "../../assets/library/two-white-framed-windows-featuring-potted-flowers-with.jpg",
     "width": 1300,
     "height": 853
   },
-  "alt": "Two white framed windows featuring potted flowers, with white wooden deck railing in front of them"
+  "alt": "Two white framed windows featuring potted flowers, with white wooden deck railing in front of them",
+  "locale": "en",
+  "translationKey": "2ccc9e80-bafc-4b7b-9250-4c77b8e0c73f"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2190ed-window-anatomy-graphic.jpg",
+    "src": "../../assets/library/architectural-window-anatomy-diagram-illustrating-the-difference-between.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Architectural window anatomy diagram illustrating the difference between structural mullions, decorative muntins, and the window frame."
+  "alt": "Architectural window anatomy diagram illustrating the difference between structural mullions, decorative muntins, and the window frame.",
+  "locale": "en",
+  "translationKey": "cbd8d541-ee20-43a0-948c-d1e6e0ca0ca2"
 }

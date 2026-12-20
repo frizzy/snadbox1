@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7f08d7-non-toxic-christmas-cleaning-products.jpg",
+    "src": "../../assets/library/eco-friendly-non-toxic-cleaning-products-and-feather.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Eco friendly non toxic cleaning products and feather duster with subtle winter holiday styling."
+  "alt": "Eco friendly non toxic cleaning products and feather duster with subtle winter holiday styling.",
+  "locale": "en",
+  "translationKey": "4682d04f-2be2-4998-8f06-a54a22abd574"
 }

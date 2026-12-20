@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0d88eb-water-droplets-on-wood-countertop.jpg",
+    "src": "../../assets/library/water-droplets-on-wood-countertop.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "water droplets on wood countertop"
+  "alt": "water droplets on wood countertop",
+  "locale": "en",
+  "translationKey": "3ab5a91f-380b-47ee-b1c5-ca29dd1c0cb8"
 }

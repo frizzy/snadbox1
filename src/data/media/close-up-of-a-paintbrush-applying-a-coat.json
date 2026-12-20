@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a406c2-brush-on-wall-detail.jpg",
+    "src": "../../assets/library/close-up-of-a-paintbrush-applying-a-coat.jpg",
     "width": 1799,
     "height": 1200
   },
-  "alt": "Close-up of a paintbrush applying a coat of eco-friendly wall paint, representing the traditional wall refresh method."
+  "alt": "Close-up of a paintbrush applying a coat of eco-friendly wall paint, representing the traditional wall refresh method.",
+  "locale": "en",
+  "translationKey": "44ed3837-844e-476e-8796-414ace8ec0d0"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c2bf84-summer-cooling-routine-graphic.jpg",
+    "src": "../../assets/library/infographic-titled-daily-summer-cooling-routine-showing-steps.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic titled Daily Summer Cooling Routine showing steps for 8 AM lockdown, minimizing appliance heat, and sunset airflow flush."
+  "alt": "Infographic titled Daily Summer Cooling Routine showing steps for 8 AM lockdown, minimizing appliance heat, and sunset airflow flush.",
+  "locale": "en",
+  "translationKey": "0185f1b6-b4b0-466b-aa0c-d8a8deaf0d9b"
 }

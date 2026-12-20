@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/2e499f-minh-pham-mbsresz2wnm-unsplash-copy.jpg",
+    "src": "../../assets/library/snake-plant-with-tall-upright-green-leaves-and.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Snake Plant with tall upright green leaves and yellow edges placed next to living room furniture.",
-  "link": "https://unsplash.com/@minhphamdesign?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@minhphamdesign?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "6978b24a-ab7f-46bf-859f-601df692f07d"
 }

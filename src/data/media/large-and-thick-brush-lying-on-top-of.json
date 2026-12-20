@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/193473-oil12.jpg",
+    "src": "../../assets/library/large-and-thick-brush-lying-on-top-of.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "Large and thick brush lying on top of wooden counter with yellow wood oil smeared next to it"
+  "alt": "Large and thick brush lying on top of wooden counter with yellow wood oil smeared next to it",
+  "locale": "en",
+  "translationKey": "af3fc09f-8378-4d2d-be1c-d0932b849f15"
 }

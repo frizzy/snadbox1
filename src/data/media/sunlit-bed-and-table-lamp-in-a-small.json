@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/6d871a-hero-how-much-space.jpg",
+    "src": "../../assets/library/sunlit-bed-and-table-lamp-in-a-small.jpg",
     "width": 1594,
     "height": 1063
   },
-  "alt": "Sunlit bed and table lamp in a small cozy home — natural wood cladded wall behind, simple bedside bench and small houseplants."
+  "alt": "Sunlit bed and table lamp in a small cozy home — natural wood cladded wall behind, simple bedside bench and small houseplants.",
+  "locale": "en",
+  "translationKey": "19daff95-bb39-49eb-a778-e29a80fe361c"
 }

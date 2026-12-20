@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e75b77-perennial-flower-beds-tulln.jpg",
+    "src": "../../assets/library/perennial-flower-beds-tulln.jpg",
     "width": 983,
     "height": 655
   },
-  "alt": "perennial flower beds tulln"
+  "alt": "perennial flower beds tulln",
+  "locale": "en",
+  "translationKey": "eca6b264-ec07-4438-9d6b-e790ae4325df"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2c7000-lumens-vs-watts-lighting-guide.jpg",
+    "src": "../../assets/library/lumens-vs-watts-lighting-chart-comparing-brightness-and.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Lumens vs watts lighting chart comparing brightness and energy use of LED and halogen bulbs"
+  "alt": "Lumens vs watts lighting chart comparing brightness and energy use of LED and halogen bulbs",
+  "locale": "en",
+  "translationKey": "e35385e5-d0ff-4eb7-98ce-27c97120c46b"
 }

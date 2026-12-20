@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1454f9-chopping-board-detail.jpg",
+    "src": "../../assets/library/close-up-of-a-wooden-kitchen-chopping-board.jpg",
     "width": 1500,
     "height": 999
   },
-  "alt": "Close-up of a wooden kitchen chopping board leaning against a counter, showing rich, restored wood grain."
+  "alt": "Close-up of a wooden kitchen chopping board leaning against a counter, showing rich, restored wood grain.",
+  "locale": "en",
+  "translationKey": "5a08297a-b5dc-4281-8235-e4c32baaf32e"
 }

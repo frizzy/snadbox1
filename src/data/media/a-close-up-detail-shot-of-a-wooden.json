@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/cf3737-neuroarchitecture-curved-wooden-chair-detail.jpg",
+    "src": "../../assets/library/a-close-up-detail-shot-of-a-wooden.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "• A close-up detail shot of a wooden chair's curved back, showcasing how soft contours and soothing geometry lower stress in residential neuroarchitecture.",
-  "link": "https://unsplash.com/@pafuxu?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@pafuxu?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "c8ac645f-6222-4c0a-a413-eb79e58f8c45"
 }

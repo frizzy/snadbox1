@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/684b29-minimalist-beige-bed-natural-light-floor-to-ceiling-window.jpg",
+    "src": "../../assets/library/a-medium-studio-shot-focusing-on-a-minimalist.jpg",
     "width": 2100,
     "height": 1400
   },
   "alt": "A medium studio shot focusing on a minimalist black iron bed headboard with clean geometric lines, emphasizing heavy-duty welded joints against a calm neutral wall.",
-  "link": "https://unsplash.com/@___atmos?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@___atmos?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "84d16dbc-ab24-49ec-8f39-0114b68326b8"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/abff7c-cotton-kitchen-runner.jpg",
+    "src": "../../assets/library/close-up-of-a-geometric-kitchen-runner-in.jpg",
     "width": 660,
     "height": 990
   },
-  "alt": "Close-up of a geometric kitchen runner in muted green and cream tones on a wooden floor with thick tasselled edges."
+  "alt": "Close-up of a geometric kitchen runner in muted green and cream tones on a wooden floor with thick tasselled edges.",
+  "locale": "en",
+  "translationKey": "f7a4648e-3075-4b1a-a230-d6658dbb170a"
 }

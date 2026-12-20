@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9b1d08-boho-final.jpg",
+    "src": "../../assets/library/boho-final.jpg",
     "width": 1919,
     "height": 1080
   },
-  "alt": "boho final"
+  "alt": "boho final",
+  "locale": "en",
+  "translationKey": "11e5af05-fc0b-4f4f-958f-e2262d9b40ba"
 }

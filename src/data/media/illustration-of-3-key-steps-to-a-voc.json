@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/03ee5d-choose-natural-graphic.jpg",
+    "src": "../../assets/library/illustration-of-3-key-steps-to-a-voc.jpg",
     "width": 1079,
     "height": 729
   },
-  "alt": "Illustration of 3 key steps to a VOC-free home: choose natural, ventilate regularly, and stay mindful"
+  "alt": "Illustration of 3 key steps to a VOC-free home: choose natural, ventilate regularly, and stay mindful",
+  "locale": "en",
+  "translationKey": "ca867d14-7018-4dbd-8421-0cf8387e60a9"
 }

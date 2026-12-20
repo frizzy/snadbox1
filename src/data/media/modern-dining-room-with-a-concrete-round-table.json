@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/a2d9ab-concrete-round-dining-table-modern-interior.jpg",
+    "src": "../../assets/library/modern-dining-room-with-a-concrete-round-table.jpg",
     "width": 2121,
     "height": 1465
   },
   "alt": "Modern dining room with a concrete round table and large ceramic vase, styled in a minimalist, sustainable interior",
-  "link": "https://unsplash.com/@spacejoy?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@spacejoy?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "8deed1e2-73b3-41ae-9071-42b3e70c071f"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/c363e6-minimalist-town-architecture-bicycle-resting-wall.jpg",
+    "src": "../../assets/library/an-editorial-minimalist-photograph-of-a-classic-bicycle.jpg",
     "width": 866,
     "height": 1300
   },
   "alt": "An editorial, minimalist photograph of a classic bicycle resting against a textured historic stone wall in a small European town.",
-  "link": "https://unsplash.com/@leakatharinafr?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@leakatharinafr?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "9ffca72b-4cbd-41eb-8d8a-3d8aa3e6717b"
 }

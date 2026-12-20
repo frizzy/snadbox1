@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/44934a-scandinavian-melyna-cote-unsplash.jpg",
+    "src": "../../assets/library/scandinavian-melyna-cote-unsplash.jpg",
     "width": 1773,
     "height": 1184
   },
   "alt": "scandinavian melyna cote unsplash",
-  "link": "https://unsplash.com/@laptiteminimaliste"
+  "link": "https://unsplash.com/@laptiteminimaliste",
+  "locale": "en",
+  "translationKey": "a2654c2d-912e-41ef-98e5-c9b2c31ad87f"
 }

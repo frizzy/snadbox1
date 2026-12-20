@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4a1ecc-baking-crafts-mocha.jpg",
+    "src": "../../assets/library/close-up-of-handmade-christmas-ornaments-and-edible.jpg",
     "width": 1799,
     "height": 1199
   },
-  "alt": "Close-up of handmade Christmas ornaments and edible decorations like gingerbread cookies, pine cones, and wood decor."
+  "alt": "Close-up of handmade Christmas ornaments and edible decorations like gingerbread cookies, pine cones, and wood decor.",
+  "locale": "en",
+  "translationKey": "bfefc95e-d346-4d16-98cc-7db83c52cbfe"
 }

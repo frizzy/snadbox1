@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2d4ce4-clay-plaster-wall-drying-childrens-room.webp",
+    "src": "../../assets/library/clay-plaster-wall-drying-childrens-room.webp",
     "width": 1800,
     "height": 1200
   },
-  "alt": "clay plaster wall drying childrens room"
+  "alt": "clay plaster wall drying childrens room",
+  "locale": "en",
+  "translationKey": "1c2b384c-dda8-4151-b74b-7f4ba19652eb"
 }

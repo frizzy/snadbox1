@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e8546f-clay-plaster-application-wall-texture.webp",
+    "src": "../../assets/library/close-up-detail-of-clay-plaster-being-applied.webp",
     "width": 666,
     "height": 1000
   },
-  "alt": "Close-up detail of clay plaster being applied to an interior wall"
+  "alt": "Close-up detail of clay plaster being applied to an interior wall",
+  "locale": "en",
+  "translationKey": "ab92ced3-8bcd-4a3d-8c6e-e0782f81f573"
 }

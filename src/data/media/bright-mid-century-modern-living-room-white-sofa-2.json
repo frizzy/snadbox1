@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/059b1d-midcentliving02.jpg",
+    "src": "../../assets/library/bright-mid-century-modern-living-room-white-sofa-2.jpg",
     "width": 1500,
     "height": 862
   },
-  "alt": "Bright mid century modern living room, white sofa, leather armchairs, ceramic table lamps and blue abstract painting"
+  "alt": "Bright mid century modern living room, white sofa, leather armchairs, ceramic table lamps and blue abstract painting",
+  "locale": "en",
+  "translationKey": "fa953d20-ac1b-4a9f-b246-89cb70e038b4"
 }

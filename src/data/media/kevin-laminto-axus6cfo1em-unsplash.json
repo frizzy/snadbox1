@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/4c4f22-kevin-laminto-axus6cfo1em-unsplash.jpg",
+    "src": "../../assets/library/kevin-laminto-axus6cfo1em-unsplash.jpg",
     "width": 1947,
     "height": 1300
   },
   "alt": "kevin laminto axus6cfo1em unsplash",
-  "link": "https://unsplash.com/@kxvn_lx?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@kxvn_lx?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "f3ca60cd-3fa2-4137-be6f-58d8f2f5985f"
 }

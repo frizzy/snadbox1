@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/21751e-plates-gold-cutlery-bunny-table-set.jpg",
+    "src": "../../assets/library/plates-gold-cutlery-bunny-table-set.jpg",
     "width": 1250,
     "height": 833
   },
-  "alt": "plates gold cutlery bunny table set"
+  "alt": "plates gold cutlery bunny table set",
+  "locale": "en",
+  "translationKey": "2790375c-41fa-492c-baae-d78646fc60e1"
 }

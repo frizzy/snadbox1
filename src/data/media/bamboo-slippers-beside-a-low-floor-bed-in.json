@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c18e0c-slippers-by-bed-home.jpg",
+    "src": "../../assets/library/bamboo-slippers-beside-a-low-floor-bed-in.jpg",
     "width": 1500,
     "height": 1004
   },
-  "alt": "Bamboo slippers beside a low floor bed in a softly sunlit, minimal bedroom"
+  "alt": "Bamboo slippers beside a low floor bed in a softly sunlit, minimal bedroom",
+  "locale": "en",
+  "translationKey": "2aa77bcb-bb6c-462a-87ab-e113bdd82625"
 }

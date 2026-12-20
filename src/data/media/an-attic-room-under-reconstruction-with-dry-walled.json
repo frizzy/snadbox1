@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/374995-chinesegate.jpg",
+    "src": "../../assets/library/an-attic-room-under-reconstruction-with-dry-walled.jpg",
     "width": 1007,
     "height": 671
   },
-  "alt": "An attic room under reconstruction with dry walled sloped ceiling and wooden construction pillars"
+  "alt": "An attic room under reconstruction with dry walled sloped ceiling and wooden construction pillars",
+  "locale": "en",
+  "translationKey": "4e911f9d-4e7d-4af5-bdce-c502cd045551"
 }

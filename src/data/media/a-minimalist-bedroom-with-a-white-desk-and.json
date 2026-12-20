@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/77de3a-jmc-reto.jpg",
+    "src": "../../assets/library/a-minimalist-bedroom-with-a-white-desk-and.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "A minimalist bedroom with a white desk and two pink chairs near a window, a large wardrobe, a pink ottoman, a mirror on the wall, and a bed reflected in the mirror."
+  "alt": "A minimalist bedroom with a white desk and two pink chairs near a window, a large wardrobe, a pink ottoman, a mirror on the wall, and a bed reflected in the mirror.",
+  "locale": "en",
+  "translationKey": "6f2b32ae-aaf3-429c-8f97-a7fb39d4d30a"
 }

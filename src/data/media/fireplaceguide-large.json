@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/175d8d-fireplaceguide-large.jpg",
+    "src": "../../assets/library/fireplaceguide-large.jpg",
     "width": 1280,
     "height": 905
   },
-  "alt": "fireplaceguide large"
+  "alt": "fireplaceguide large",
+  "locale": "en",
+  "translationKey": "4835ca79-96f1-4998-bb25-63ea69021b3f"
 }

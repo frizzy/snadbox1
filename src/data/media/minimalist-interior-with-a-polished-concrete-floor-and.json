@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/8ef0dd-high-thermal-mass-concrete-flooring.jpg",
+    "src": "../../assets/library/minimalist-interior-with-a-polished-concrete-floor-and.jpg",
     "width": 1000,
     "height": 1500
   },
   "alt": "Minimalist interior with a polished concrete floor and stone wall, demonstrating high thermal lag materials.",
-  "link": "https://unsplash.com/@jojoyuen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@jojoyuen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "27117e23-661f-4d48-9af8-60808edae244"
 }

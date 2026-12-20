@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ececda-patio-night.jpg",
+    "src": "../../assets/library/cosy-backyard-patio-design-at-night-with-warm.jpg",
     "width": 1400,
     "height": 933
   },
-  "alt": "Cosy backyard patio design at night with warm twinkle lights, comfortable outdoor seating, potted summer flowers."
+  "alt": "Cosy backyard patio design at night with warm twinkle lights, comfortable outdoor seating, potted summer flowers.",
+  "locale": "en",
+  "translationKey": "4af4dcc6-4e04-4952-bc45-eb57889c2b91"
 }

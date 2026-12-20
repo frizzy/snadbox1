@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/189c34-industrialapartment.jpg",
+    "src": "../../assets/library/tiny-industrial-themed-kitchen-living-space-with-leather.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "Tiny industrial themed kitchen-living space with leather sofa, black kitchen and green walls"
+  "alt": "Tiny industrial themed kitchen-living space with leather sofa, black kitchen and green walls",
+  "locale": "en",
+  "translationKey": "dc17ed90-669c-4d04-a703-2caedfadf429"
 }

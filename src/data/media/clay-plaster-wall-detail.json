@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a26f78-clay-plaster-wall-detail.jpg",
+    "src": "../../assets/library/clay-plaster-wall-detail.jpg",
     "width": 1500,
     "height": 1000
   },
-  "alt": "clay plaster wall detail"
+  "alt": "clay plaster wall detail",
+  "locale": "en",
+  "translationKey": "6089b7e2-b7ed-49bb-ac94-4e3c634f29db"
 }

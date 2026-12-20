@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7438ad-sofa-fumes.jpg",
+    "src": "../../assets/library/conceptual-image-of-a-white-sofa-emitting-fumes.jpg",
     "width": 1078,
     "height": 729
   },
-  "alt": "Conceptual image of a white sofa emitting fumes — visual metaphor for off-gassing from synthetic furniture materials."
+  "alt": "Conceptual image of a white sofa emitting fumes — visual metaphor for off-gassing from synthetic furniture materials.",
+  "locale": "en",
+  "translationKey": "6594ac65-9417-4d5f-8b8c-bc9403bf87cc"
 }

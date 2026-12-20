@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ee19a4-living-loop-of-rooms-graphic.jpg",
+    "src": "../../assets/library/minimal-floor-plan-diagram-showing-a-continuous-loop.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Minimal floor plan diagram showing a continuous loop of interconnected rooms with curved flow line, illustrating circular circulation through interior spaces"
+  "alt": "Minimal floor plan diagram showing a continuous loop of interconnected rooms with curved flow line, illustrating circular circulation through interior spaces",
+  "locale": "en",
+  "translationKey": "e1282474-9cb4-49ac-aeec-5680734edde1"
 }

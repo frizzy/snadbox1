@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/69283f-cork02s.jpg",
+    "src": "../../assets/library/cork02s.jpg",
     "width": 1050,
     "height": 1400
   },
-  "alt": "cork02s"
+  "alt": "cork02s",
+  "locale": "en",
+  "translationKey": "ca14f7cc-3f63-4c39-83f1-be85ac241056"
 }

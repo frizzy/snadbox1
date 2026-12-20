@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d9aa1d-mecleaningblur.jpg",
+    "src": "../../assets/library/mecleaningblur.jpg",
     "width": 2172,
     "height": 1417
   },
-  "alt": "mecleaningblur"
+  "alt": "mecleaningblur",
+  "locale": "en",
+  "translationKey": "34a2f28c-77c4-4208-b74a-b19ce065c97d"
 }

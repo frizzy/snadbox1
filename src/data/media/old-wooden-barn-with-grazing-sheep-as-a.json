@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/91d781-our-house-sheep.jpg",
+    "src": "../../assets/library/old-wooden-barn-with-grazing-sheep-as-a.jpg",
     "width": 1200,
     "height": 800
   },
-  "alt": "Old wooden barn with grazing sheep as a perfect building site for an eco home."
+  "alt": "Old wooden barn with grazing sheep as a perfect building site for an eco home.",
+  "locale": "en",
+  "translationKey": "b229fcec-a827-4b78-b0a7-272bc64cad58"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/29ae65-wood-floor-sun-flooded.jpg",
+    "src": "../../assets/library/wooden-floor-illuminated-by-sunlight-near-an-open.jpg",
     "width": 1400,
     "height": 933
   },
-  "alt": "Wooden floor illuminated by sunlight near an open door leading to a terrace, emphasizing the connection between indoor and outdoor living spaces."
+  "alt": "Wooden floor illuminated by sunlight near an open door leading to a terrace, emphasizing the connection between indoor and outdoor living spaces.",
+  "locale": "en",
+  "translationKey": "5d829d9a-1103-4ebc-bf02-406df2756291"
 }

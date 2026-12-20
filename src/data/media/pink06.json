@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/56dee6-pink06.jpg",
+    "src": "../../assets/library/pink06.jpg",
     "width": 1125,
     "height": 1500
   },
-  "alt": "pink06"
+  "alt": "pink06",
+  "locale": "en",
+  "translationKey": "e8badfe9-0ac3-4f79-9d05-deb88eaa61d1"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5ff4ba-utility-room-layout.jpg",
+    "src": "../../assets/library/a-minimalist-architectural-floor-plan-diagram-highlighting-a.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "A minimalist architectural floor plan diagram highlighting a clever utility room placement along the north wall nested between two bathrooms for optimal workflow."
+  "alt": "A minimalist architectural floor plan diagram highlighting a clever utility room placement along the north wall nested between two bathrooms for optimal workflow.",
+  "locale": "en",
+  "translationKey": "0a72df89-b755-44d1-8151-04bb6ab164ea"
 }

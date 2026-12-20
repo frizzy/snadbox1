@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3cb6e2-showering-mould-prevention.jpg",
+    "src": "../../assets/library/shower-with-running-water-creating-steam-highlighting-areas.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Shower with running water creating steam, highlighting areas where moisture can accumulate and encourage mould growth if not wiped or ventilated"
+  "alt": "Shower with running water creating steam, highlighting areas where moisture can accumulate and encourage mould growth if not wiped or ventilated",
+  "locale": "en",
+  "translationKey": "a8cc3a97-5225-41a2-b5b6-e19c16b60747"
 }

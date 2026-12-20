@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/f0cd70-organic-white-biophilic-interior-armchair.jpg",
+    "src": "../../assets/library/organically-shaped-armchair-with-pouf-in-a-calm.jpg",
     "width": 1800,
     "height": 1200
   },
   "alt": "Organically shaped armchair with pouf in a calm biophilic interior setting with abundant sunlight.",
-  "link": "https://unsplash.com/@davidkristianto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@davidkristianto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "197017e3-c468-4c03-b65c-ca5fbcb7ccd1"
 }

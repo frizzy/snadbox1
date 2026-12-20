@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/30e0c3-sage-bedroom-final.jpg",
+    "src": "../../assets/library/sage-bedroom-final.jpg",
     "width": 1919,
     "height": 1080
   },
-  "alt": "sage bedroom final"
+  "alt": "sage bedroom final",
+  "locale": "en",
+  "translationKey": "94cf4078-f0ff-4736-a1c6-2e58140452e1"
 }

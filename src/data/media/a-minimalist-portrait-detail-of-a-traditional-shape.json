@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/6387c6-refurbished-white-plaster-masonry-corner-stove.jpg",
+    "src": "../../assets/library/a-minimalist-portrait-detail-of-a-traditional-shape.jpg",
     "width": 1300,
     "height": 1950
   },
   "alt": "• A minimalist portrait detail of a traditional shape, white-plastered refurbished corner masonry oven stove with a copper bucket sitting on top.",
-  "link": "https://unsplash.com/@alextyson195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@alextyson195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "e65d9e25-4ad3-472e-9bca-fb401e9c73a9"
 }

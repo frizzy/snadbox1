@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/74d942-organic-cotton-material.jpg",
+    "src": "../../assets/library/close-up-of-organic-cotton-plant-and-fabric.jpg",
     "width": 1300,
     "height": 866
   },
-  "alt": "Close-up of organic cotton plant and fabric with 100% organic cotton label, representing natural mattress ticking."
+  "alt": "Close-up of organic cotton plant and fabric with 100% organic cotton label, representing natural mattress ticking.",
+  "locale": "en",
+  "translationKey": "9b99db08-f325-44ed-b729-16f1bf8ab84f"
 }

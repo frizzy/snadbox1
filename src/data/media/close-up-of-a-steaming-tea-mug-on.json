@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/91d996-steaming-ceramic-cup-with-tea-on-wooden-stool.jpg",
+    "src": "../../assets/library/close-up-of-a-steaming-tea-mug-on.jpg",
     "width": 1000,
     "height": 1500
   },
   "alt": "Close-up of a steaming tea mug on a wooden stool in cool morning sunlight, emphasizing natural light in the home.",
-  "link": "https://unsplash.com/@simplymersah?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@simplymersah?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "94a7c48c-823a-433b-9cd8-d5344d435a96"
 }

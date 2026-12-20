@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/93af4b-how-to-zone-large-layout-graphic.png",
+    "src": "../../assets/library/diagram-showing-how-to-zone-a-large-layout.png",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Diagram showing how to zone a large layout using architectural bones, circulation paths, a primary anchor and secondary zones."
+  "alt": "Diagram showing how to zone a large layout using architectural bones, circulation paths, a primary anchor and secondary zones.",
+  "locale": "en",
+  "translationKey": "60a33d3d-7582-458a-877e-27624a43173e"
 }

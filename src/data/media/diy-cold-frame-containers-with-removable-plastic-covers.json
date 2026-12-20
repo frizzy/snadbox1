@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3d33c9-two-diy-mini-cold-frames-crack-opened.webp",
+    "src": "../../assets/library/diy-cold-frame-containers-with-removable-plastic-covers.webp",
     "width": 1700,
     "height": 1132
   },
-  "alt": "DIY cold-frame containers with removable plastic covers, one closed and one opened to reveal growing plants"
+  "alt": "DIY cold-frame containers with removable plastic covers, one closed and one opened to reveal growing plants",
+  "locale": "en",
+  "translationKey": "53f87c74-9aa1-408f-9f1f-a2a21c95d152"
 }

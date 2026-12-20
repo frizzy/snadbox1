@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/d27feb-dark-timber-bed-frame-matching-hardwood-sideboard.jpg",
+    "src": "../../assets/library/a-sideways-wide-angle-shot-of-a-premium.jpg",
     "width": 1767,
     "height": 1178
   },
   "alt": "A sideways wide-angle shot of a premium, dark timber bed frame showcasing natural grain patterns, paired with a matching hardwood sideboard on the right in a spacious bedroom layout.",
-  "link": "https://unsplash.com/@claybanks"
+  "link": "https://unsplash.com/@claybanks",
+  "locale": "en",
+  "translationKey": "c80ef8c8-80df-438e-9196-3b879bbe804d"
 }

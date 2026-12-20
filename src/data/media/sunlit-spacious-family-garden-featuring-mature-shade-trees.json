@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8ff46d-garden-view.jpg",
+    "src": "../../assets/library/sunlit-spacious-family-garden-featuring-mature-shade-trees.jpg",
     "width": 915,
     "height": 609
   },
-  "alt": "Sunlit spacious family garden featuring mature shade trees and minimalist swings, capturing the essence of sustainable slow living and outdoor wellness for a four-person family."
+  "alt": "Sunlit spacious family garden featuring mature shade trees and minimalist swings, capturing the essence of sustainable slow living and outdoor wellness for a four-person family.",
+  "locale": "en",
+  "translationKey": "997c24d8-1197-4761-9f56-6f5ce6558563"
 }

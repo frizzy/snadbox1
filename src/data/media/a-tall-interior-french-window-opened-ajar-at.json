@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8cb9ff-french-window-vent-open.jpg",
+    "src": "../../assets/library/a-tall-interior-french-window-opened-ajar-at.jpg",
     "width": 966,
     "height": 1450
   },
-  "alt": "A tall interior French window opened ajar at the top, frame-view looking out onto a serene and lush green garden layout."
+  "alt": "A tall interior French window opened ajar at the top, frame-view looking out onto a serene and lush green garden layout.",
+  "locale": "en",
+  "translationKey": "2b7a1ee9-9745-48be-a984-c124d775f0d7"
 }

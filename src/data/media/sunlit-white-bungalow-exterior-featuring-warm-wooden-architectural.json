@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c933ab-tropical-house-windows-render-3x2.jpg",
+    "src": "../../assets/library/sunlit-white-bungalow-exterior-featuring-warm-wooden-architectural.jpg",
     "width": 1600,
     "height": 900
   },
-  "alt": "Sunlit white bungalow exterior featuring warm wooden architectural windows, natural wood terracing, and a clean modern design."
+  "alt": "Sunlit white bungalow exterior featuring warm wooden architectural windows, natural wood terracing, and a clean modern design.",
+  "locale": "en",
+  "translationKey": "52797b0e-a2ee-4d22-832a-409c05d07884"
 }

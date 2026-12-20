@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5b9c57-wheel-barrows.jpg",
+    "src": "../../assets/library/rustic-garden-work-zone-showing-heavy-duty-wheelbarrows.jpg",
     "width": 903,
     "height": 1200
   },
-  "alt": "Rustic garden work zone showing heavy-duty wheelbarrows next to a neatly stacked firewood pile and climbing green vines against a natural stone wall."
+  "alt": "Rustic garden work zone showing heavy-duty wheelbarrows next to a neatly stacked firewood pile and climbing green vines against a natural stone wall.",
+  "locale": "en",
+  "translationKey": "db662356-ae7e-4759-8e1d-db5b9aa20263"
 }

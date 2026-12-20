@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/113639-areca-palm-plant.jpg",
+    "src": "../../assets/library/areca-palm-with-long-feathery-fronds-bringing-a.jpg",
     "width": 1600,
     "height": 1131
   },
   "alt": "Areca Palm with long feathery fronds bringing a tropical touch to a bright interior.",
-  "link": "https://unsplash.com/@feeypflanzen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@feeypflanzen?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "0d49513c-5023-4892-8ab1-2615f0667895"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/089659-paintings-storage.jpg",
+    "src": "../../assets/library/paintings-storage.jpg",
     "width": 1726,
     "height": 1300
   },
-  "alt": "paintings storage"
+  "alt": "paintings storage",
+  "locale": "en",
+  "translationKey": "e278fb2e-b61f-4c26-8f65-dae5f0eb7a95"
 }

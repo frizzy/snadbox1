@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1acb8c-entry-final.jpg",
+    "src": "../../assets/library/entry-final.jpg",
     "width": 1806,
     "height": 1080
   },
-  "alt": "entry final"
+  "alt": "entry final",
+  "locale": "en",
+  "translationKey": "8d2bc8d2-765e-4f49-875d-30073d48d80b"
 }

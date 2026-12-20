@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/b2c2d9-modern-home-overhang-over-large-windows.jpg",
+    "src": "../../assets/library/modern-home-exterior-showing-deep-roof-overhangs-casting.jpg",
     "width": 1300,
     "height": 866
   },
   "alt": "Modern home exterior showing deep roof overhangs casting shadows over windows to block summer sun.",
-  "link": "https://unsplash.com/@a2bba2bb?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@a2bba2bb?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "ffb454e8-e97d-4257-bf06-7e5247cb27cf"
 }

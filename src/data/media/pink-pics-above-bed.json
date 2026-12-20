@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c8a7cb-pink-pics-above-bed.jpg",
+    "src": "../../assets/library/pink-pics-above-bed.jpg",
     "width": 1300,
     "height": 1725
   },
-  "alt": "pink pics above bed"
+  "alt": "pink pics above bed",
+  "locale": "en",
+  "translationKey": "31910496-b231-4614-95b6-135361af33f5"
 }

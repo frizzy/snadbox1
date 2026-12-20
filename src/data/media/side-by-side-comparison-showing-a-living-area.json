@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3f9055-natural-light-comparison-zoning.webp",
+    "src": "../../assets/library/side-by-side-comparison-showing-a-living-area.webp",
     "width": 1800,
     "height": 1116
   },
-  "alt": "Side-by-side comparison showing a living area positioned towards natural light on the left and away from the light on the right."
+  "alt": "Side-by-side comparison showing a living area positioned towards natural light on the left and away from the light on the right.",
+  "locale": "en",
+  "translationKey": "36bd1f5c-8f99-4193-95c2-231a8ff56299"
 }

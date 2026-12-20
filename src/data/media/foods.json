@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2b88b0-foods.jpg",
+    "src": "../../assets/library/foods.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "foods"
+  "alt": "foods",
+  "locale": "en",
+  "translationKey": "c1ef5df8-c887-4b1f-b8e7-2adc516bdb6e"
 }

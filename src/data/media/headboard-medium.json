@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/24316b-headboard-medium.jpg",
+    "src": "../../assets/library/headboard-medium.jpg",
     "width": 640,
     "height": 480
   },
-  "alt": "headboard medium"
+  "alt": "headboard medium",
+  "locale": "en",
+  "translationKey": "6b3aa6d8-1527-4663-a524-c2c7365a3ab3"
 }

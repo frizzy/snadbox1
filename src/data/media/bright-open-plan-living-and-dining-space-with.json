@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/bfbb48-indoor-outdoor-flow-loop.jpg",
+    "src": "../../assets/library/bright-open-plan-living-and-dining-space-with.jpg",
     "width": 1400,
     "height": 933
   },
   "alt": "Bright open-plan living and dining space with interior doorway frame and wide open patio doors leading to outdoor area, showing indoor-outdoor connection",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "32ec4b19-2582-4cab-99c6-157c1bf2cd4c"
 }

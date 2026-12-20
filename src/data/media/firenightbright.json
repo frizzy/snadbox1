@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2002ae-firenightbright.jpg",
+    "src": "../../assets/library/firenightbright.jpg",
     "width": 1500,
     "height": 956
   },
-  "alt": "firenightbright"
+  "alt": "firenightbright",
+  "locale": "en",
+  "translationKey": "28c3d8d8-683d-4e4d-a582-540042ce372e"
 }

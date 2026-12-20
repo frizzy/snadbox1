@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3c2d36-glamgreen.jpg",
+    "src": "../../assets/library/glamgreen.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "glamgreen"
+  "alt": "glamgreen",
+  "locale": "en",
+  "translationKey": "38e3870c-a800-4074-bbc6-18122a5494a8"
 }

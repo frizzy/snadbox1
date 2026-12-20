@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/b5bc50-light-switch-white-wall.jpg",
+    "src": "../../assets/library/minimalist-white-wall-with-a-single-light-switch.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Minimalist white wall with a single light switch, representing a high-touch area to sanitize.",
-  "link": "https://unsplash.com/@izzyfisch_?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@izzyfisch_?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "79632a17-cd72-4f1c-9296-4632f0b51134"
 }

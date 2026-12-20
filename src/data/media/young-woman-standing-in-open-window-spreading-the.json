@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/1d59ed-woman-in-open-window.jpg",
+    "src": "../../assets/library/young-woman-standing-in-open-window-spreading-the.jpg",
     "width": 1248,
     "height": 832
   },
   "alt": "Young woman standing in open window spreading the curtains aside as symbol of morning fresh air routine.",
-  "link": "https://unsplash.com/@blueniloufar?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@blueniloufar?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "cd214f33-7a20-46fa-82d7-8828527aed86"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/dc14ce-naturaloffice.001.jpg",
+    "src": "../../assets/library/home-office-with-a-white-desk-and-rolling.jpg",
     "width": 1024,
     "height": 768
   },
-  "alt": "Home office with a white desk and rolling chair, wooden dresser, wall art of leaves, green and beige accent decor, and a woven hanging light."
+  "alt": "Home office with a white desk and rolling chair, wooden dresser, wall art of leaves, green and beige accent decor, and a woven hanging light.",
+  "locale": "en",
+  "translationKey": "ab130b3a-7217-4b66-b383-ffaaff7425ce"
 }

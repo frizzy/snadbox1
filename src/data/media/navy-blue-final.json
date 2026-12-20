@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/a1b9ed-navy-blue-final.jpg",
+    "src": "../../assets/library/navy-blue-final.jpg",
     "width": 1600,
     "height": 900
   },
-  "alt": "navy blue final"
+  "alt": "navy blue final",
+  "locale": "en",
+  "translationKey": "b0680e05-172d-409c-84ca-bd8cc9ca43e1"
 }

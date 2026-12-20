@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/2f7612-london-city-view-from-window.jpg",
+    "src": "../../assets/library/view-over-london-city-from-a-window-as.jpg",
     "width": 2500,
     "height": 1667
   },
   "alt": "View over London city from a window, as seen from a lived-in home",
-  "link": "https://unsplash.com/@lison?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lison?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "ed8ac792-9257-4ca1-9058-ac4097572bee"
 }

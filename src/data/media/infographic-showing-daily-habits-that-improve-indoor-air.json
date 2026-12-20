@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3e385d-daily-fresh-air-practices-graphic.jpg",
+    "src": "../../assets/library/infographic-showing-daily-habits-that-improve-indoor-air.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Infographic showing daily habits that improve indoor air including window airing, bedding ventilation, cooking ventilation, and plant care."
+  "alt": "Infographic showing daily habits that improve indoor air including window airing, bedding ventilation, cooking ventilation, and plant care.",
+  "locale": "en",
+  "translationKey": "b0a986d0-e41e-4142-b28d-cb8b6be462c8"
 }

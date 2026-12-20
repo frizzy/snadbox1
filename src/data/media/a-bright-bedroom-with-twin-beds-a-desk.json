@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/143b58-jm-reto.jpg",
+    "src": "../../assets/library/a-bright-bedroom-with-twin-beds-a-desk.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "A bright bedroom with twin beds, a desk near a window, and teddy bears on the beds."
+  "alt": "A bright bedroom with twin beds, a desk near a window, and teddy bears on the beds.",
+  "locale": "en",
+  "translationKey": "eea1e0ce-332f-4921-b737-5f6135f1d707"
 }

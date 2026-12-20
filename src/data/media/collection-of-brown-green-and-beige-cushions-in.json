@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7aa351-mocha-xmas-cushions.jpg",
+    "src": "../../assets/library/collection-of-brown-green-and-beige-cushions-in.jpg",
     "width": 1024,
     "height": 682
   },
-  "alt": "Collection of brown, green, and beige cushions in Christmas theme, arranged together, showcasing natural, cosy festive styling."
+  "alt": "Collection of brown, green, and beige cushions in Christmas theme, arranged together, showcasing natural, cosy festive styling.",
+  "locale": "en",
+  "translationKey": "83216a4c-381a-4043-9d18-35c53f654ec0"
 }

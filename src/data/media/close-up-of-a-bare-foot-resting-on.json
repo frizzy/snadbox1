@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/33bda2-foot-on-wood-floor.jpg",
+    "src": "../../assets/library/close-up-of-a-bare-foot-resting-on.jpg",
     "width": 1054,
     "height": 1400
   },
-  "alt": "Close-up of a bare foot resting on an oiled wooden floor, showing natural texture and the warm, tactile surface of real wood."
+  "alt": "Close-up of a bare foot resting on an oiled wooden floor, showing natural texture and the warm, tactile surface of real wood.",
+  "locale": "en",
+  "translationKey": "7c47f111-3139-475a-bb4c-061fafa38d79"
 }

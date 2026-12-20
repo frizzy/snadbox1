@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ba009f-plant-leaf-wiping.jpg",
+    "src": "../../assets/library/close-up-of-a-hand-gently-wiping-dust.jpg",
     "width": 1500,
     "height": 1000
   },
-  "alt": "Close-up of a hand gently wiping dust off a green indoor plant with a soft, damp cloth."
+  "alt": "Close-up of a hand gently wiping dust off a green indoor plant with a soft, damp cloth.",
+  "locale": "en",
+  "translationKey": "87b2b407-bbea-4d83-9cfe-79f0462f672f"
 }

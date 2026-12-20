@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/a71823-burning-candle-close-up-warm-dining-atmosphere.jpg",
+    "src": "../../assets/library/close-up-of-a-burning-candle-creating-a.jpg",
     "width": 1688,
     "height": 1178
   },
   "alt": "Close-up of a burning candle creating a warm, cosy dining atmosphere.",
-  "link": "https://unsplash.com/@ellienelie?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@ellienelie?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "3d5c36cb-22ca-46ee-92e3-a0a5ddf96db9"
 }

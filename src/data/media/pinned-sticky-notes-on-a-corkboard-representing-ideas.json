@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f69d24-sticky-notes-corkboard.jpg",
+    "src": "../../assets/library/pinned-sticky-notes-on-a-corkboard-representing-ideas.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Pinned sticky notes on a corkboard, representing ideas, to-dos, and cluttered thoughts."
+  "alt": "Pinned sticky notes on a corkboard, representing ideas, to-dos, and cluttered thoughts.",
+  "locale": "en",
+  "translationKey": "64e82cb2-1501-42b4-b216-68f7265194b1"
 }

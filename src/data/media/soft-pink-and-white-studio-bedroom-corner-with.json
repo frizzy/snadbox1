@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/70570f-pink-studio-bed-layout.jpg",
+    "src": "../../assets/library/soft-pink-and-white-studio-bedroom-corner-with.jpg",
     "width": 1620,
     "height": 1080
   },
-  "alt": "Soft pink and white studio bedroom corner with built-in bed nook and gentle layered textures"
+  "alt": "Soft pink and white studio bedroom corner with built-in bed nook and gentle layered textures",
+  "locale": "en",
+  "translationKey": "6c28c650-1359-43b9-8d42-60417d81dac3"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/16a280-high-touch-areas-graphic.jpg",
+    "src": "../../assets/library/illustrated-diagram-highlighting-frequently-touched-home-surfaces-like.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Illustrated diagram highlighting frequently touched home surfaces like door handles, light switches, and cabinet pulls for spring cleaning."
+  "alt": "Illustrated diagram highlighting frequently touched home surfaces like door handles, light switches, and cabinet pulls for spring cleaning.",
+  "locale": "en",
+  "translationKey": "731c5665-d3e3-4ef5-8f06-e332994dfd01"
 }

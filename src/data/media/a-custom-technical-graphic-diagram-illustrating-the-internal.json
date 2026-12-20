@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e6cf1b-inside-hmrv-graphic.png",
+    "src": "../../assets/library/a-custom-technical-graphic-diagram-illustrating-the-internal.png",
     "width": 1800,
     "height": 1200
   },
-  "alt": "A custom technical graphic diagram illustrating the internal airflow mechanics and heat recovery process inside an MVHR ventilation system."
+  "alt": "A custom technical graphic diagram illustrating the internal airflow mechanics and heat recovery process inside an MVHR ventilation system.",
+  "locale": "en",
+  "translationKey": "177d9b02-94b8-4e2e-9052-3c382f8fa87a"
 }

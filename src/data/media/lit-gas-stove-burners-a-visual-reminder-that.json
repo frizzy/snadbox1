@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/74edb0-gas-stove.jpg",
+    "src": "../../assets/library/lit-gas-stove-burners-a-visual-reminder-that.jpg",
     "width": 1079,
     "height": 728
   },
-  "alt": "Lit gas stove burners — a visual reminder that cooking appliances can contribute to indoor air pollution"
+  "alt": "Lit gas stove burners — a visual reminder that cooking appliances can contribute to indoor air pollution",
+  "locale": "en",
+  "translationKey": "6037d78c-2059-4e8d-a4b0-ab02e3f1063b"
 }

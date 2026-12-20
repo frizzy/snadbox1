@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/51b604-afrofire.jpg",
+    "src": "../../assets/library/afrofire.jpg",
     "width": 1280,
     "height": 720
   },
-  "alt": "afrofire"
+  "alt": "afrofire",
+  "locale": "en",
+  "translationKey": "e36e1c26-7748-4d43-9d37-cfccc04f476b"
 }

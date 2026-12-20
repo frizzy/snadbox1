@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0fcffd-serviets.jpg",
+    "src": "../../assets/library/serviets.jpg",
     "width": 1300,
     "height": 975
   },
-  "alt": "serviets"
+  "alt": "serviets",
+  "locale": "en",
+  "translationKey": "28ce2eaa-e44b-4362-9c39-3b1c60abc573"
 }

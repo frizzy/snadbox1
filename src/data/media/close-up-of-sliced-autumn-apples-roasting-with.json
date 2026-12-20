@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/e54789-baked-cinnamon-apples-natural-fragrance.jpg",
+    "src": "../../assets/library/close-up-of-sliced-autumn-apples-roasting-with.jpg",
     "width": 1125,
     "height": 750
   },
   "alt": "Close up of sliced autumn apples roasting with organic walnuts, cinnamon and cloves in a clean oven.",
-  "link": "https://unsplash.com/@liia8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@liia8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "56495fdb-b513-448b-b1bb-019d752ffc82"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/855206-new-wool-rug.jpg",
+    "src": "../../assets/library/handwoven-beige-cotton-wool-rug-texture-close-up.jpg",
     "width": 1400,
     "height": 933
   },
-  "alt": "Handwoven beige cotton–wool rug texture close-up"
+  "alt": "Handwoven beige cotton–wool rug texture close-up",
+  "locale": "en",
+  "translationKey": "e97c4216-ddbc-4592-bdf7-a81da649e00a"
 }

@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/267e71-bright-under-window-sink-brass-tap.jpg",
+    "src": "../../assets/library/white-kitchen-sink-under-window-with-green-tile.jpg",
     "width": 1400,
     "height": 933
   },
   "alt": "White kitchen sink under window with green tile backsplash and natural daylight.",
-  "link": "https://unsplash.com/@inkyhills?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@inkyhills?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "e900e88a-d672-4f14-a844-53fea50cb24c"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/883c6c-hero-living-room-swap.jpg",
+    "src": "../../assets/library/upgraded-sustainable-living-room-with-beige-sofa-cotton.jpg",
     "width": 1400,
     "height": 1050
   },
-  "alt": "Upgraded sustainable living room with beige sofa, cotton–wool rug, solid wood coffee table, two neutral chairs, and Christmas tree"
+  "alt": "Upgraded sustainable living room with beige sofa, cotton–wool rug, solid wood coffee table, two neutral chairs, and Christmas tree",
+  "locale": "en",
+  "translationKey": "8adc527a-a088-421d-9ffa-3712dab1cb78"
 }

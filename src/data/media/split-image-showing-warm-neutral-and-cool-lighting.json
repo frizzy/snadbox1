@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/67f903-bedside-lamp-colour-temperature-comparison.jpg",
+    "src": "../../assets/library/split-image-showing-warm-neutral-and-cool-lighting.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Split image showing warm, neutral and cool lighting in one interior space"
+  "alt": "Split image showing warm, neutral and cool lighting in one interior space",
+  "locale": "en",
+  "translationKey": "33d099ee-253c-47b1-a171-da02cc272a26"
 }

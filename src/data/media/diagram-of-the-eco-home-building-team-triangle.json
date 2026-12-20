@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f0c177-team-triangle-graphic.jpg",
+    "src": "../../assets/library/diagram-of-the-eco-home-building-team-triangle.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Diagram of the eco-home building team triangle: architect, contractor, and building supervisor, emphasising collaboration and oversight."
+  "alt": "Diagram of the eco-home building team triangle: architect, contractor, and building supervisor, emphasising collaboration and oversight.",
+  "locale": "en",
+  "translationKey": "bc2b496b-6f78-4cb1-b995-ea79e84645bb"
 }

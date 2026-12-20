@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5dd407-img-7258-medium.jpg",
+    "src": "../../assets/library/img-7258-medium.jpg",
     "width": 640,
     "height": 480
   },
-  "alt": "img 7258 medium"
+  "alt": "img 7258 medium",
+  "locale": "en",
+  "translationKey": "46f87c82-ea07-433e-9517-51615846891a"
 }

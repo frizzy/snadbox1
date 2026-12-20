@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/32a691-girl-on-swing.jpg",
+    "src": "../../assets/library/a-child-on-a-round-tree-swing-hanging.jpg",
     "width": 580,
     "height": 809
   },
-  "alt": "A child on a round tree swing hanging of a large walnut tree and smaller tree and child wooden play house."
+  "alt": "A child on a round tree swing hanging of a large walnut tree and smaller tree and child wooden play house.",
+  "locale": "en",
+  "translationKey": "3abad14f-97ab-4494-a400-68509b1f5c4f"
 }

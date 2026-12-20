@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/d05cbe-hans-isaacson-33ml-z9jslo-unsplash.jpg",
+    "src": "../../assets/library/hans-isaacson-33ml-z9jslo-unsplash.jpg",
     "width": 2500,
     "height": 1965
   },
   "alt": "hans isaacson 33ml z9jslo unsplash",
-  "link": "https://unsplash.com/photos/a-living-room-with-a-wood-burning-stove-33ML-Z9JsLo"
+  "link": "https://unsplash.com/photos/a-living-room-with-a-wood-burning-stove-33ML-Z9JsLo",
+  "locale": "en",
+  "translationKey": "e0fb0eb3-a72a-439f-b056-8adcfa8bf737"
 }

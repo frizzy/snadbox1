@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7e4e8c-violet-final.jpg",
+    "src": "../../assets/library/violet-final.jpg",
     "width": 1746,
     "height": 1044
   },
-  "alt": "violet final"
+  "alt": "violet final",
+  "locale": "en",
+  "translationKey": "e37555f9-f9d4-4a2e-a039-5c796568fc45"
 }

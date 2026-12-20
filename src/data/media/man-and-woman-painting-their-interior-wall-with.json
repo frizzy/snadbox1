@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/21330c-diy-painting.jpg",
+    "src": "../../assets/library/man-and-woman-painting-their-interior-wall-with.jpg",
     "width": 1079,
     "height": 729
   },
-  "alt": "Man and woman painting their interior wall with beige paint — choosing low-VOC paints can help improve air quality."
+  "alt": "Man and woman painting their interior wall with beige paint — choosing low-VOC paints can help improve air quality.",
+  "locale": "en",
+  "translationKey": "010c0970-1265-4336-95f9-cde883ab8d09"
 }

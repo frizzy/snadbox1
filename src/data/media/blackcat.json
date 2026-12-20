@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/0116ec-blackcat.jpg",
+    "src": "../../assets/library/blackcat.jpg",
     "width": 1300,
     "height": 1623
   },
-  "alt": "blackcat"
+  "alt": "blackcat",
+  "locale": "en",
+  "translationKey": "93e5b64a-e456-4260-8465-15decd6f5ba1"
 }

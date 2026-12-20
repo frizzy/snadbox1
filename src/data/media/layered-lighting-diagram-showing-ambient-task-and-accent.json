@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2f0d82-layered-lighting-ambient-task-accent.jpg",
+    "src": "../../assets/library/layered-lighting-diagram-showing-ambient-task-and-accent.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Layered lighting diagram showing ambient, task and accent light in an interior room"
+  "alt": "Layered lighting diagram showing ambient, task and accent light in an interior room",
+  "locale": "en",
+  "translationKey": "dfa90da5-ac78-4500-8956-427a841d5a68"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f3820c-white-studio-bed-hero.jpg",
+    "src": "../../assets/library/minimal-white-studio-layout-with-natural-wood-and.jpg",
     "width": 1350,
     "height": 900
   },
-  "alt": "Minimal white studio layout with natural wood and bed doubling as sofa configuration shown from angled top view"
+  "alt": "Minimal white studio layout with natural wood and bed doubling as sofa configuration shown from angled top view",
+  "locale": "en",
+  "translationKey": "a8866a43-3d99-4ec4-accc-0ed0eb7ec852"
 }

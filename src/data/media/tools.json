@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/09c3b9-tools.jpg",
+    "src": "../../assets/library/tools.jpg",
     "width": 1827,
     "height": 1200
   },
-  "alt": "tools"
+  "alt": "tools",
+  "locale": "en",
+  "translationKey": "cbb432a8-42ab-4685-8320-3010e62c69b3"
 }

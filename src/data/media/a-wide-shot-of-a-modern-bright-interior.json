@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/314bea-modern-home-black-tiled-kachelofen-hearth.jpg",
+    "src": "../../assets/library/a-wide-shot-of-a-modern-bright-interior.jpg",
     "width": 1350,
     "height": 899
   },
   "alt": "A wide shot of a modern, bright interior featuring a large black tiled traditional European Kachelofen masonry stove as the room's central anchor.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "451f35a7-e7e3-494c-bd46-29b6f9b570d3"
 }

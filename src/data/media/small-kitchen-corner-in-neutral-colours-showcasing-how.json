@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/531113-tiny-kitchen-3x2.jpg",
+    "src": "../../assets/library/small-kitchen-corner-in-neutral-colours-showcasing-how.jpg",
     "width": 1080,
     "height": 720
   },
-  "alt": "Small kitchen corner in neutral colours showcasing how tiny kitchens can be practical and cosy."
+  "alt": "Small kitchen corner in neutral colours showcasing how tiny kitchens can be practical and cosy.",
+  "locale": "en",
+  "translationKey": "fbe0054b-1f9d-4cff-8c3e-79ce6478a13d"
 }

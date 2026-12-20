@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/8b08b7-bailey-alexander-a77cxb4kbqq-unsplash.jpg",
+    "src": "../../assets/library/bailey-alexander-a77cxb4kbqq-unsplash.jpg",
     "width": 2500,
     "height": 3750
   },
   "alt": "bailey alexander a77cxb4kbqq unsplash",
-  "link": "https://unsplash.com/@baileyal3xander?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+  "link": "https://unsplash.com/@baileyal3xander?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+  "locale": "en",
+  "translationKey": "b2dd5b71-cc18-41d0-a441-0e7dedd79213"
 }

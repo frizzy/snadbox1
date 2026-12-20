@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b1d2ff-living-room-old.jpg",
+    "src": "../../assets/library/living-room-old.jpg",
     "width": 1770,
     "height": 1180
   },
-  "alt": "living room old"
+  "alt": "living room old",
+  "locale": "en",
+  "translationKey": "ca83c1bf-58a2-4494-b538-cb5d689e0239"
 }

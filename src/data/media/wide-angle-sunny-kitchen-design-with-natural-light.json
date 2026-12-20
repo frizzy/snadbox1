@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/e75843-wide-shot-sun-lit-kitchen.jpg",
+    "src": "../../assets/library/wide-angle-sunny-kitchen-design-with-natural-light.jpg",
     "width": 1500,
     "height": 1000
   },
   "alt": "Wide-angle sunny kitchen design with natural light flooding the countertops and cabinets.",
-  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@claybanks?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "9c80fdac-a8a9-4096-8aa9-16af8030a0ff"
 }

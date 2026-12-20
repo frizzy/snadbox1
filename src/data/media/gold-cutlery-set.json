@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/44489d-gold-cutlery-set.jpg",
+    "src": "../../assets/library/gold-cutlery-set.jpg",
     "width": 974,
     "height": 649
   },
-  "alt": "gold cutlery set"
+  "alt": "gold cutlery set",
+  "locale": "en",
+  "translationKey": "8e1682bd-9d8a-4702-87b3-5adce2e2eb38"
 }

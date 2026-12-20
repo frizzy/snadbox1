@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4cbeb2-mocha-bedroom.jpg",
+    "src": "../../assets/library/bedroom-decorated-in-white-mocha-and-green-christmas.jpg",
     "width": 1600,
     "height": 1118
   },
-  "alt": "Bedroom decorated in white, mocha, and green Christmas accents with soft textiles and seasonal greenery."
+  "alt": "Bedroom decorated in white, mocha, and green Christmas accents with soft textiles and seasonal greenery.",
+  "locale": "en",
+  "translationKey": "3bad4c12-42d7-4909-8239-1a1b235a6a72"
 }

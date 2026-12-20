@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b216d9-thriving-pepper-tomatoe-plants-in-garden-pots.webp",
+    "src": "../../assets/library/growing-tomato-and-pepper-plants-in-containers-after.webp",
     "width": 1800,
     "height": 1199
   },
-  "alt": "Growing tomato and pepper plants in containers after being started in a small DIY garden setup"
+  "alt": "Growing tomato and pepper plants in containers after being started in a small DIY garden setup",
+  "locale": "en",
+  "translationKey": "b7b1e915-2c8a-478c-a6f9-0db41fe11aa4"
 }

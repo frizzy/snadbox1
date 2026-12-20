@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/98293e-cosy-winter-lifestyle-woolly-slippers-armchair.jpg",
+    "src": "../../assets/library/a-modern-wooden-wicker-armchair-with-a-book.jpg",
     "width": 1087,
     "height": 1450
   },
   "alt": "A modern wooden wicker armchair with a book and pen, styled with a pale wool blanket and cosy winter woolly slippers.",
-  "link": "https://unsplash.com/@prophsee?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@prophsee?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "c796eac2-5e9e-4907-a37e-cc531207654c"
 }

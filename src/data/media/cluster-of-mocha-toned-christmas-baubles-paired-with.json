@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4f474c-mocha-xmas-baubles.jpg",
+    "src": "../../assets/library/cluster-of-mocha-toned-christmas-baubles-paired-with.jpg",
     "width": 1400,
     "height": 933
   },
-  "alt": "Cluster of mocha-toned Christmas baubles paired with textured natural decor, creating a warm, sophisticated holiday display."
+  "alt": "Cluster of mocha-toned Christmas baubles paired with textured natural decor, creating a warm, sophisticated holiday display.",
+  "locale": "en",
+  "translationKey": "be7760d5-6a57-478a-9d5f-093e3913bdb5"
 }

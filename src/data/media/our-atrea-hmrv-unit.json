@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ba7a36-our-atrea-hmrv-unit.jpg",
+    "src": "../../assets/library/our-atrea-hmrv-unit.jpg",
     "width": 978,
     "height": 1300
   },
-  "alt": "our atrea hmrv unit"
+  "alt": "our atrea hmrv unit",
+  "locale": "en",
+  "translationKey": "0f28aeea-ffdf-4a2c-bf4f-6b14c8940d06"
 }

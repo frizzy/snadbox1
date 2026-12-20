@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/c71dbf-dusty-pink-final.jpg",
+    "src": "../../assets/library/dusty-pink-final.jpg",
     "width": 1919,
     "height": 1080
   },
-  "alt": "dusty pink final"
+  "alt": "dusty pink final",
+  "locale": "en",
+  "translationKey": "fdd5d9b1-6d4d-45e3-99fb-7ae87e5fd602"
 }

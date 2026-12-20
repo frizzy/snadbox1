@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/e8e4c8-cutlerydrawer.jpg",
+    "src": "../../assets/library/cutlerydrawer.jpg",
     "width": 1600,
     "height": 1048
   },
-  "alt": "cutlerydrawer"
+  "alt": "cutlerydrawer",
+  "locale": "en",
+  "translationKey": "8e1b0ccf-e555-456a-8adb-298d1e516009"
 }

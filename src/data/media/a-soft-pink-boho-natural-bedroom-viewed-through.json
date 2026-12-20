@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/37c8ce-pink-bedroom-thorugh-door-view.jpg",
+    "src": "../../assets/library/a-soft-pink-boho-natural-bedroom-viewed-through.jpg",
     "width": 833,
     "height": 1250
   },
-  "alt": "A soft pink boho natural bedroom viewed through an open door, filled with warm daylight"
+  "alt": "A soft pink boho natural bedroom viewed through an open door, filled with warm daylight",
+  "locale": "en",
+  "translationKey": "bfbb6a15-8287-487f-a584-72856a2625e8"
 }

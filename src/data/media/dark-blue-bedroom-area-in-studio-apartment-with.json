@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b424c7-blue-studio-bed-layout.jpg",
+    "src": "../../assets/library/dark-blue-bedroom-area-in-studio-apartment-with.jpg",
     "width": 1500,
     "height": 998
   },
-  "alt": "Dark blue bedroom area in studio apartment with softly partitioned double bed and defined sleeping zone"
+  "alt": "Dark blue bedroom area in studio apartment with softly partitioned double bed and defined sleeping zone",
+  "locale": "en",
+  "translationKey": "55dadfe2-4061-4c8e-bf85-5d1d291a8ff3"
 }

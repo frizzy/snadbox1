@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b2ad00-tutorial03.jpg",
+    "src": "../../assets/library/the-three-final-images-displaying-steps-how-to.jpg",
     "width": 1300,
     "height": 920
   },
-  "alt": "The three final images displaying steps how to make tassels from wool"
+  "alt": "The three final images displaying steps how to make tassels from wool",
+  "locale": "en",
+  "translationKey": "d26943f0-643a-4ce5-bc3b-a67902d47fc2"
 }

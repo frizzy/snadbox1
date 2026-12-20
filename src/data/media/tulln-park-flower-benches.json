@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/ebf890-tulln-park-flower-benches.webp",
+    "src": "../../assets/library/tulln-park-flower-benches.webp",
     "width": 1400,
     "height": 933
   },
-  "alt": "What If a Town Could Lower Your Heart Rate?"
+  "alt": "What If a Town Could Lower Your Heart Rate?",
+  "locale": "en",
+  "translationKey": "d06f1fe6-0976-4215-8afe-c8452c502ae0"
 }

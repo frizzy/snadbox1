@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/3664bd-infographic-shaded-of-brown.jpg",
+    "src": "../../assets/library/infographic-shaded-of-brown.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "infographic shaded of brown"
+  "alt": "infographic shaded of brown",
+  "locale": "en",
+  "translationKey": "63c72970-36fa-49bb-aa79-d2d7584eaf02"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/57e1ac-wool-rug-bright-3x2.jpg",
+    "src": "../../assets/library/close-up-of-a-fringed-wool-blanket-draped.jpg",
     "width": 1700,
     "height": 1133
   },
-  "alt": "Close-up of a fringed wool blanket draped over a beige sofa, lit by natural sunlight, highlighting soft textures."
+  "alt": "Close-up of a fringed wool blanket draped over a beige sofa, lit by natural sunlight, highlighting soft textures.",
+  "locale": "en",
+  "translationKey": "dea8f2f2-e9ad-437e-8ee6-cf7ddb4e59ec"
 }

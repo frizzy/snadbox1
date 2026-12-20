@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/967f89-woodfloors.jpg",
+    "src": "../../assets/library/woodfloors.jpg",
     "width": 1125,
     "height": 1500
   },
-  "alt": "woodfloors"
+  "alt": "woodfloors",
+  "locale": "en",
+  "translationKey": "998ab374-7890-4f29-9e45-88ea5f4a8af4"
 }

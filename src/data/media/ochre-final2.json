@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/f17dad-ochre-final2.jpg",
+    "src": "../../assets/library/ochre-final2.jpg",
     "width": 1903,
     "height": 1080
   },
-  "alt": "ochre final2"
+  "alt": "ochre final2",
+  "locale": "en",
+  "translationKey": "bbdc0e51-9733-435f-aaab-78018f26c74c"
 }

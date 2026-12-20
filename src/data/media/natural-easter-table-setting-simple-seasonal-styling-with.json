@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/d3be7e-easter-table-setting.jpg",
+    "src": "../../assets/library/natural-easter-table-setting-simple-seasonal-styling-with.jpg",
     "width": 1299,
     "height": 865
   },
-  "alt": "Natural Easter table setting — simple seasonal styling with linen, greenery, and minimal decor."
+  "alt": "Natural Easter table setting — simple seasonal styling with linen, greenery, and minimal decor.",
+  "locale": "en",
+  "translationKey": "5462b67e-9aef-4afd-b87a-3dd69ca599e5"
 }

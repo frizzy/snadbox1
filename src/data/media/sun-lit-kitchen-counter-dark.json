@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/44e256-sun-lit-kitchen-counter-dark.jpg",
+    "src": "../../assets/library/sun-lit-kitchen-counter-dark.jpg",
     "width": 1400,
     "height": 932
   },
-  "alt": "sun lit kitchen counter dark"
+  "alt": "sun lit kitchen counter dark",
+  "locale": "en",
+  "translationKey": "34d37afb-1717-4b1d-912e-6160d95017aa"
 }

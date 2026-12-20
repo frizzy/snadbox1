@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/44fc38-cuttlery-on-table-acoustic-comfort.webp",
+    "src": "../../assets/library/a-minimalist-interior-table-setting-for-one-featuring.webp",
     "width": 999,
     "height": 1500
   },
-  "alt": "A minimalist interior table setting for one featuring a ceramic plate and metallic cutlery arranged on the right side of a natural wood dining table."
+  "alt": "A minimalist interior table setting for one featuring a ceramic plate and metallic cutlery arranged on the right side of a natural wood dining table.",
+  "locale": "en",
+  "translationKey": "659a05bd-2dad-406d-92d2-53fe4d5c43df"
 }

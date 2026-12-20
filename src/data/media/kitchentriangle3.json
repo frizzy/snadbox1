@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7d739f-kitchentriangle3.jpg",
+    "src": "../../assets/library/kitchentriangle3.jpg",
     "width": 1079,
     "height": 698
   },
-  "alt": "kitchentriangle3"
+  "alt": "kitchentriangle3",
+  "locale": "en",
+  "translationKey": "46da00dc-1a95-4a71-94a4-06e555be1a6e"
 }

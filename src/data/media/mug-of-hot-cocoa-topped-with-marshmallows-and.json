@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/28b9a1-xmas-mug-with-cocoa.jpg",
+    "src": "../../assets/library/mug-of-hot-cocoa-topped-with-marshmallows-and.jpg",
     "width": 1073,
     "height": 807
   },
-  "alt": "Mug of hot cocoa topped with marshmallows and warming spices, held over a cozy blanket, evoking comforting winter holiday moments"
+  "alt": "Mug of hot cocoa topped with marshmallows and warming spices, held over a cozy blanket, evoking comforting winter holiday moments",
+  "locale": "en",
+  "translationKey": "5c5f581d-a547-4c4b-93a5-9916f8138787"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/cc4065-foraged-easter-branch-decor.jpg",
+    "src": "../../assets/library/origami-and-laurel-leaf-garland-with-origami-chicks.jpg",
     "width": 1450,
     "height": 966
   },
-  "alt": "Origami and laurel leaf garland with origami chicks and seasonal flowers — playful spring wall decor for Easter."
+  "alt": "Origami and laurel leaf garland with origami chicks and seasonal flowers — playful spring wall decor for Easter.",
+  "locale": "en",
+  "translationKey": "c2ad4413-cf86-4b3d-a7ed-44f432121885"
 }

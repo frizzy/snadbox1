@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/924819-tactile-floor-threshold-architectural-psychology.jpg",
+    "src": "../../assets/library/close-up-view-of-feet-walking-over-a.jpg",
     "width": 900,
     "height": 1200
   },
-  "alt": "Close up view of feet walking over a room threshold demonstrating the tactile psychology of transitions in architecture"
+  "alt": "Close up view of feet walking over a room threshold demonstrating the tactile psychology of transitions in architecture",
+  "locale": "en",
+  "translationKey": "bdbc6981-bb72-496a-b78d-6953dcf962d3"
 }

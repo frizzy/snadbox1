@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8e293e-infographic-96vs49-layout.jpg",
+    "src": "../../assets/library/side-by-side-simplified-floorplans-96-m2-family.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Side-by-side simplified floorplans: 96 m² family layout (open living, 3 bedrooms) vs 49 m² compact layout (open living + single bedroom), with room callouts."
+  "alt": "Side-by-side simplified floorplans: 96 m² family layout (open living, 3 bedrooms) vs 49 m² compact layout (open living + single bedroom), with room callouts.",
+  "locale": "en",
+  "translationKey": "fb4c02bb-1a7e-4d76-b92d-650be85dab04"
 }

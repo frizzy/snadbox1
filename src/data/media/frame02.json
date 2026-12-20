@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/4d74b3-frame02.jpg",
+    "src": "../../assets/library/frame02.jpg",
     "width": 875,
     "height": 953
   },
-  "alt": "frame02"
+  "alt": "frame02",
+  "locale": "en",
+  "translationKey": "443f75dc-7d5a-4db1-a074-baad0a7b6956"
 }

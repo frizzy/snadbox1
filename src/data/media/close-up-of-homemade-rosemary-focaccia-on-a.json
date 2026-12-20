@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/abb99a-focaccia-bread-easter.jpg",
+    "src": "../../assets/library/close-up-of-homemade-rosemary-focaccia-on-a.jpg",
     "width": 1150,
     "height": 766
   },
-  "alt": "Close-up of homemade rosemary focaccia on a wooden board — rustic bread as part of a spring table setting."
+  "alt": "Close-up of homemade rosemary focaccia on a wooden board — rustic bread as part of a spring table setting.",
+  "locale": "en",
+  "translationKey": "ba17d0a5-6816-4cd9-9711-9ef6c575783b"
 }

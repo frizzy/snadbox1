@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/c373ce-red-wallpapered-window-nook.jpg",
+    "src": "../../assets/library/a-cosy-window-nook-with-red-anima-themed.jpg",
     "width": 1200,
     "height": 800
   },
   "alt": "A cosy window nook with red anima themed wall-paper and soft grey and red cushions to portray selective wallpaper accents.",
-  "link": "https://unsplash.com/@linlin411?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@linlin411?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "c96c7c4f-a666-4e7c-b0a1-c493baf88697"
 }

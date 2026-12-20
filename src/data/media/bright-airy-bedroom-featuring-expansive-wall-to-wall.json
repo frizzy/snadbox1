@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/d2eb4a-bright-carpeted-bedroom.jpg",
+    "src": "../../assets/library/bright-airy-bedroom-featuring-expansive-wall-to-wall.jpg",
     "width": 1350,
     "height": 900
   },
   "alt": "Bright, airy bedroom featuring expansive wall-to-wall cream wool carpeting, capturing the sensory quiet and thermal comfort of a natural interior.",
-  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@lisaanna195?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "8fe06348-f281-45c7-86a9-2cb992083a33"
 }

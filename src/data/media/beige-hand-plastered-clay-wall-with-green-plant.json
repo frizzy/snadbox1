@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/7353b6-clay01s.jpg",
+    "src": "../../assets/library/beige-hand-plastered-clay-wall-with-green-plant.jpg",
     "width": 1124,
     "height": 1500
   },
-  "alt": "Beige hand plastered clay wall with green plant in banana leaf planter"
+  "alt": "Beige hand plastered clay wall with green plant in banana leaf planter",
+  "locale": "en",
+  "translationKey": "54e02306-28b1-419e-bb44-e18e5b037260"
 }

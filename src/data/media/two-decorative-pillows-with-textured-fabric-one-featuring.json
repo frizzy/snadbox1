@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/9e8f7c-mediumcushions-medium-background-removed.png",
+    "src": "../../assets/library/two-decorative-pillows-with-textured-fabric-one-featuring.png",
     "width": 640,
     "height": 549
   },
-  "alt": "Two decorative pillows with textured fabric, one featuring a black and white geometric pattern and the other with a color-blocked beige, brown, and cream design."
+  "alt": "Two decorative pillows with textured fabric, one featuring a black and white geometric pattern and the other with a color-blocked beige, brown, and cream design.",
+  "locale": "en",
+  "translationKey": "80a78cc5-04b1-4b87-aa5d-1d269dfdc8ba"
 }

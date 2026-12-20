@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/1cfa44-forsythia-spring-blooms-in-vase.jpg",
+    "src": "../../assets/library/forsythia-blooms-in-a-transparent-glass-vase-bright.jpg",
     "width": 1350,
     "height": 899
   },
-  "alt": "Forsythia blooms in a transparent glass vase — bright yellow spring flowers as a simple table decor."
+  "alt": "Forsythia blooms in a transparent glass vase — bright yellow spring flowers as a simple table decor.",
+  "locale": "en",
+  "translationKey": "2fe70336-e952-410e-a275-58ab34a62817"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/2d1b9d-beigeshade01.jpg",
+    "src": "../../assets/library/beigeshade01.jpg",
     "width": 1500,
     "height": 1125
   },
-  "alt": "beigeshade01"
+  "alt": "beigeshade01",
+  "locale": "en",
+  "translationKey": "712da13d-ab3b-4749-bd8b-8c1517ba0626"
 }

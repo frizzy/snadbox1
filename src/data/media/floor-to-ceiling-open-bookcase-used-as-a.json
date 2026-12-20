@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/da3b45-open-plan-room-divider-see-through-bookcase.webp",
+    "src": "../../assets/library/floor-to-ceiling-open-bookcase-used-as-a.webp",
     "width": 1200,
     "height": 1800
   },
   "alt": "Floor-to-ceiling open bookcase used as a see-through room divider and vertical cue between areas in an open-plan interior.",
-  "link": "https://unsplash.com/@adryan_studio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText"
+  "link": "https://unsplash.com/@adryan_studio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+  "locale": "en",
+  "translationKey": "546cc98e-311e-456f-83d5-e0c0c20cf68c"
 }

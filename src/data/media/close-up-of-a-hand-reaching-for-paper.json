@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/98d81e-close-up-of-a-hand-reaching-for-paper-from-a-custom-plywood-toilet-roll-dispenser-showing-bespoke-storage-details-in-a-practical-utility-room.jpg",
+    "src": "../../assets/library/close-up-of-a-hand-reaching-for-paper.jpg",
     "width": 922,
     "height": 1300
   },
-  "alt": "close up of a hand reaching for paper from a custom plywood toilet roll dispenser showing bespoke storage details in a practical utility room."
+  "alt": "close up of a hand reaching for paper from a custom plywood toilet roll dispenser showing bespoke storage details in a practical utility room.",
+  "locale": "en",
+  "translationKey": "53be6489-fbd3-4636-9e1b-eb9c7b92493c"
 }

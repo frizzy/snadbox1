@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/74a32a-kitchenshelving.jpg",
+    "src": "../../assets/library/kitchenshelving.jpg",
     "width": 1864,
     "height": 1123
   },
-  "alt": "kitchenshelving"
+  "alt": "kitchenshelving",
+  "locale": "en",
+  "translationKey": "0bcfddc7-96cd-483e-99d9-4b5554b75881"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/92c25e-garden-scissors-cutting.jpg",
+    "src": "../../assets/library/person-wearing-durable-canvas-gardening-gloves-carefully-pruning.jpg",
     "width": 1250,
     "height": 833
   },
-  "alt": "Person wearing durable canvas gardening gloves carefully pruning deadhead flowers to encourage new growth in a holistic family garden."
+  "alt": "Person wearing durable canvas gardening gloves carefully pruning deadhead flowers to encourage new growth in a holistic family garden.",
+  "locale": "en",
+  "translationKey": "1d41232c-55df-4b0c-868c-7177ffebceeb"
 }

@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/5f83a7-3-pile-declutter-method.jpg",
+    "src": "../../assets/library/three-pile-decluttering-system-with-labeled-piles-donate.jpg",
     "width": 1800,
     "height": 1200
   },
-  "alt": "Three-pile decluttering system with labeled piles: Donate, Sell/Pass On, Discard, showing percentages from a real-life home decluttering project."
+  "alt": "Three-pile decluttering system with labeled piles: Donate, Sell/Pass On, Discard, showing percentages from a real-life home decluttering project.",
+  "locale": "en",
+  "translationKey": "c8f4fe0a-fcee-41ad-9cb9-103755c7c9d3"
 }

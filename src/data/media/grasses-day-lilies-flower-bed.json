@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/25e7b6-grasses-day-lilies-flower-bed.webp",
+    "src": "../../assets/library/grasses-day-lilies-flower-bed.webp",
     "width": 1250,
     "height": 833
   },
-  "alt": "grasses day lilies flower bed"
+  "alt": "grasses day lilies flower bed",
+  "locale": "en",
+  "translationKey": "c0d0d6d1-1b11-4311-ab87-1fe61358dfd8"
 }

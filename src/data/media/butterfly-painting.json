@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/8a23fb-butterfly-painting.jpg",
+    "src": "../../assets/library/butterfly-painting.jpg",
     "width": 1726,
     "height": 1300
   },
-  "alt": "butterfly painting"
+  "alt": "butterfly painting",
+  "locale": "en",
+  "translationKey": "7648da68-287b-4748-9c6f-bdc73223f705"
 }

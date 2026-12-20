@@ -1,9 +1,11 @@
 {
   "image": {
-    "src": "../../assets/library/b6d834-kirill-x-votnvjege-unsplash-3x2.jpg",
+    "src": "../../assets/library/kirill-x-votnvjege-unsplash-3x2.jpg",
     "width": 1437,
     "height": 958
   },
   "alt": "kirill x votnvjege unsplash 3x2",
-  "link": "https://www.westwing.de/pendelleuchte-selin-aus-beton-159014.html"
+  "link": "https://www.westwing.de/pendelleuchte-selin-aus-beton-159014.html",
+  "locale": "en",
+  "translationKey": "1221cb6e-b3f3-47b4-a6aa-48fdbc75b9ff"
 }

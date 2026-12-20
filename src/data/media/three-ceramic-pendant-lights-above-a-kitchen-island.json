@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/6f2a7d-hero-kitchen-island-ceramic-row-lamps.jpg",
+    "src": "../../assets/library/three-ceramic-pendant-lights-above-a-kitchen-island.jpg",
     "width": 2300,
     "height": 1467
   },
-  "alt": "Three ceramic pendant lights above a kitchen island demonstrating warm home lighting design"
+  "alt": "Three ceramic pendant lights above a kitchen island demonstrating warm home lighting design",
+  "locale": "en",
+  "translationKey": "bd407703-fbf3-406f-a9dc-aeaebc8a3098"
 }

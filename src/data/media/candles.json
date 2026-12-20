@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/b25f73-candles.jpg",
+    "src": "../../assets/library/candles.jpg",
     "width": 1054,
     "height": 1400
   },
-  "alt": "candles"
+  "alt": "candles",
+  "locale": "en",
+  "translationKey": "87ffb30d-d001-4ae1-a8b3-3876f62f455c"
 }

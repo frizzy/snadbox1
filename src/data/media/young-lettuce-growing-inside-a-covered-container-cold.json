@@ -1,8 +1,10 @@
 {
   "image": {
-    "src": "../../assets/library/598286-curly-leaf-lettuce-plant-in-cold-frame.webp",
+    "src": "../../assets/library/young-lettuce-growing-inside-a-covered-container-cold.webp",
     "width": 1199,
     "height": 1687
   },
-  "alt": "Young lettuce growing inside a covered container cold frame with a watering can beside it"
+  "alt": "Young lettuce growing inside a covered container cold frame with a watering can beside it",
+  "locale": "en",
+  "translationKey": "bc910737-ac22-43ae-a403-a4cd25106393"
 }
